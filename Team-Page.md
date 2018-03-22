@@ -15,7 +15,7 @@ We will develop a registration system for "Young Scientists Competition" that ta
 
 All the team members graduated 12 years of studying and have full matriculation certificate,  
 Served in the military,  
-and now third year students of software engineering in the Jerusalem College of Engineering 
+and now we are at the third year of our studies for software engineering at the Jerusalem College of Engineering 
 
 ## Client
 - Name: "Young Scientists Competition" in the Bloomfield Science Museum
