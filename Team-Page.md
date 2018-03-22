@@ -20,7 +20,7 @@ and now we are at the third year of our studies for software engineering at the 
 ## Client
 - Name: "Young Scientists Competition" in the Bloomfield Science Museum
 - Contact name: Roni
-- E-Mail: 
+- E-Mail: Ronybc@mada.org.il
 - Type: Museum
 - Phone: 050-6234866
 
