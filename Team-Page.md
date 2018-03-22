@@ -22,7 +22,7 @@ and now third year students of software engineering in the Jerusalem College of 
 - Contact name: Roni
 - E-Mail: 
 - Type: Museum
-- Phone:
+- Phone: 050-6234866
 
 ## Our standards
 
