@@ -1,3 +1,3 @@
-Welcome to the ScientistsCompetition wiki!
+### Welcome to the Scientists Competition wiki!
 
 
