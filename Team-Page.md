@@ -1,7 +1,10 @@
 We will develop a registration system for "Young Scientists Competition" that takes place at the Israeli science museum in Jerusalem.
 
+
+
 ## Team members
-[!(https://avatars3.githubusercontent.com/u/37343936?s=460&v=4)](https://github.com/moranzargari)
+![https://github.com/moranzargari](https://avatars3.githubusercontent.com/u/37343936?s=460&v=4)
+
 [!(https://avatars1.githubusercontent.com/u/37287921?s=460&v=4)](https://github.com/adihalali)
 [!(https://avatars1.githubusercontent.com/u/37401545?s=460&v=4)](https://github.com/alexlvz)
 [!(https://avatars1.githubusercontent.com/u/37264555?s=460&v=4)](https://github.com/igorkh9999)
