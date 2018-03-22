@@ -25,8 +25,8 @@ and now we are at the third year of our studies for software engineering at the 
 - Phone: 050-6234866
 
 ## Our standards
-We believe in full cooperation between our team members, with full equality and respect for everyone in our team. We believe that these values will maximize our capabilities as a group and will lead us to create a high quality product
+We believe in full cooperation between our team members, with full equality and respect for everyone in our team. We believe that these values will maximize our capabilities as a group and will lead us to create a high quality product.
 
 ## Team communication
 We hold weekly meetings in which we discuss the development of the project. We discuss at these meetings tasks from the past week and we set goals for next one.
-communication between team members is done through our whatsappp project group, as well as through emails and Gitter chat
+communication between team members is done through our whatsappp project group, as well as through emails and Gitter chat.
