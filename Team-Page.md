@@ -3,7 +3,7 @@ We will develop a registration system for "Young Scientists Competition" that ta
 
 
 ## Team members
-![](https://avatars3.githubusercontent.com/u/37343936?s=460&v=4){:width="200px"}
+![](https://avatars3.githubusercontent.com/u/37343936?s=460&v=4 | width=200)
 
 
 [!(https://avatars1.githubusercontent.com/u/37287921?s=460&v=4)](https://github.com/adihalali)
