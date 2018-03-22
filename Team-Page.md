@@ -1,9 +1,26 @@
 We will develop a registration system for "Young Scientists Competition" that takes place at the Israeli science museum in Jerusalem.
 
-Our team members are:
+## Team members
 
-- Moran Zargari
-- Adi Halali
-- Itay Hefetz
-- Igor kholodenko
-- Alex Levenzon
+## Dirversity
+ 
+<ins>Moran Zargari</ins> - Female, married, lives in Jerusalem, 26 years old   
+<ins>Adi Halali</ins> - Female, lives in Jerusalem, 26 years old  
+<ins>Alex Levenzon</ins> - Male, Engaged, lives in Jerusalem, 27 years old   
+<ins>Itay Hefetz</ins> - Male, lives in Jerusalem, 27 years old   
+<ins>Igor kholodenko</ins> - Male, lives in Jerusalem, 27 years old  
+
+All the team members graduated 12 years of studying and have full matriculation certificate,  
+Served in the military,  
+and now third year students of software engineering in the Jerusalem College of Engineering 
+
+## Client
+- Name: "Young Scientists Competition" in the Bloomfield Science Museum
+- Contact name: Roni
+- E-Mail: 
+- Type: Museum
+- Phone:
+
+## Our standards
+
+## Team communication
