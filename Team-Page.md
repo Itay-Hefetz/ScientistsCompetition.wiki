@@ -1,7 +1,7 @@
 We will develop a registration system for "Young Scientists Competition" that takes place at the Israeli science museum in Jerusalem.
 
 ## Team members
-
+[![](https://avatars0.githubusercontent.com/u/37272107?s=460&v=4)](https://github.com/Itay-Hefetz)
 ## Dirversity
  
 <ins>Moran Zargari</ins> - Female, married, lives in Jerusalem, 26 years old   
