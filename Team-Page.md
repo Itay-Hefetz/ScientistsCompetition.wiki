@@ -12,6 +12,7 @@ We will develop a registration system for "Young Scientists Competition" that ta
 
 ### Dirversity
  
+* * *
 <ins>Moran Zargari</ins> - Female, married, lives in Jerusalem, 26 years old   
 <ins>Adi Halali</ins> - Female, lives in Jerusalem, 26 years old  
 <ins>Alex Levenzon</ins> - Male, Engaged, lives in Jerusalem, 27 years old   
