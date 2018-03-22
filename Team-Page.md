@@ -13,7 +13,7 @@ We will develop a registration system for "Young Scientists Competition" that ta
 <ins>Itay Hefetz</ins> - Male, lives in Jerusalem, 27 years old   
 <ins>Igor kholodenko</ins> - Male, lives in Jerusalem, 27 years old  
 
-All the team members graduated 12 years of studying and have full matriculation certificate,  
+All team members graduated 12 years of studies and have full matriculation certificate,  
 Served in the military,  
 and now we are at the third year of our studies for software engineering at the Jerusalem College of Engineering 
 
