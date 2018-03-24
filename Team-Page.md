@@ -2,8 +2,7 @@ We will develop a registration system for "Young Scientists Competition" that ta
 
 ## Team members
 
-[![](https://avatars3.githubusercontent.com/u/37343936?s=150&v=4)](https://github.com/moranzargari)
-[![](https://avatars1.githubusercontent.com/u/37287921?s=150&v=4)](https://github.com/adihalali)   
+[![](https://avatars3.githubusercontent.com/u/37343936?s=150&v=4)](https://github.com/moranzargari)[![](https://avatars1.githubusercontent.com/u/37287921?s=150&v=4)](https://github.com/adihalali)   
 [![](https://avatars1.githubusercontent.com/u/37401545?s=150&v=4)](https://github.com/alexlvz)   
 [![](https://avatars1.githubusercontent.com/u/37264555?s=150&v=4)](https://github.com/igorkh9999)   
 [![](https://avatars0.githubusercontent.com/u/37272107?s=150&v=4)](https://github.com/Itay-Hefetz) 
