@@ -22,9 +22,9 @@ Our system is planned to include this web-pages:
 6. More points will definitely come through our development process.
 
 ## Risk Management
-| Description of the risk  |probability| impact | Mitigation Plan |
-| ------------------------ | --------- | ------ | --------------- |
-| Failure to comply times  | High      | Medium | Set more times at week with the team |
+| Description of the risk  |probability| Mitigation Plan |
+| ------------------------ | --------- | --------------- |
+| Failure to comply times  | High      | Set more times at week with the team |
 | aaaa | Medium | Medium | aaaaa |
 
 ## Development Environment & Technology
