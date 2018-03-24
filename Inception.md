@@ -25,7 +25,7 @@ Our system is planned to include this web-pages:
 | Description of the risk  |probability| Mitigation Plan |
 | ------------------------ | --------- | --------------- |
 | Failure to comply times  | High      | Set more times at week with the team |
-| aaaa | Medium | Medium | aaaaa |
+| Lack of adequate knowledge for meeting costumer requierments| High| Medium | aaaaa |
 
 ## Development Environment & Technology
 We will develop our app for running on web browsers using Angular 2.4 , Firebase and some more tools that we will
