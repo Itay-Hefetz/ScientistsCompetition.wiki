@@ -28,9 +28,13 @@ Our system is planned to include this web-pages:
 | aaaa | Medium | Medium | aaaaa |
 
 ## Development Environment & Technology
+We will develop our app for running on web browsers using Angular 2.4 , Firebase and some more tools that we will
+discuss through development process.
 
 ## Version Control
+We will use GIT platform
 
 ## Coding Conventions
+Coding conventions according to JS, TS, HTML and CSS conventions.
 
 ## Use-case Diagram
