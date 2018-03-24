@@ -26,6 +26,7 @@ Our system is planned to include this web-pages:
 | ------------------------ | --------- | --------------- |
 | Failure to comply times  | High      | Set more times at week with the team |
 | Lack of adequate knowledge for meeting clientrequierments| High| Meeting with the clinet for a mutual expactions for the projects level and fiiling the lack of knowledge by the project team|
+| Servers unexpected errors  | Medium      | Thecnical risk, Meeting with the responsible for technical support |
 
 ## Development Environment & Technology
 We will develop our app for running on web browsers using Angular 2.4 , Firebase and some more tools that we will
