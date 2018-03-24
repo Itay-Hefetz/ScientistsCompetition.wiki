@@ -1,4 +1,6 @@
-## Process
+## About the process
+The Product will be developed using the agile method, meaning that we will develop the product by 2 weeks iterations, 
+each iteration will include a new module.
 
 ## General Features List
 
