@@ -25,7 +25,7 @@ Our system is planned to include this web-pages:
 | Description of the risk  |probability| Mitigation Plan |
 | ------------------------ | --------- | --------------- |
 | Failure to meet target dates  | High      | Divide tasks between team members to meet the deadlines|
-| Lack of adequate knowledge for meeting client requierments| High| Meeting with the client for a mutual expectations for the projects level and fiiling the lack of knowledge by the project team|
+| Lack of adequate knowledge for meeting client requierments| High| Meeting with the client for a mutual expectations for the projects level and filling the lack of knowledge by the project team|
 | Servers unexpected errors  | Medium      | Thecnical risk, A meeting with the technical support to find ways of resolving the problem should we encounter a problem  |
 | Bugs during software testing near the project completion date  | Medium      | Perform software testing near any changes made|
 | Changes in customer requirements  | Medium      | Ensure that the project is conducted as agreed upon at the initial meeting, and that any significant change will be discussed in advance with the team to coordinate new expectations|
