@@ -23,7 +23,16 @@ Our system is planned to include this web-pages:
    Excel tables with registered users.
 6. More points will definitely come through our development process.
 
-#We will break the project development into X stages
+**We will break the project development into X stages**
+
+Stage I:
+We will develop the login system including the registration form. User will be able to register and securely login to a temporary page.
+
+Stage II:
+Second part of the registration process, including project file upload. In addition we will develop extra UI features.
+
+Stage III:
+Develop the administrator environment (Database and users management) that will allow admins to manage and analyze the registration system.
 
 ## Risk Management
 | Description of the risk  |probability|Severity| Response |
