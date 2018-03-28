@@ -32,7 +32,7 @@ Our system is planned to include this web-pages:
 | Firebase DB goes down| Low| High| The customer will maintain a backup server to keep a snapshot of all stored data|
 
 ## Development Environment & Technology
-We will develop our app for running on web browsers using Angular 2.4 , Firebase and some more tools that we will
+We will develop our app for running on web browsers using Angular 2.5 , Bootstrap, Material, Firebase and some more tools that we will
 discuss through development process.
 
 ## Version Control
