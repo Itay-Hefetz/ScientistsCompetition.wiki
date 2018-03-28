@@ -29,7 +29,7 @@ Our system is planned to include this web-pages:
 | Servers unexpected errors  | Medium      || Technical risk, A meeting with the technical support to find ways of resolving the problem should we encounter a problem  ||
 | Bugs during software testing near the project completion date  | Medium      || Perform software tests during all the development process||
 | Changes in customer requirements  | Medium      || Ensure that the project is conducted as agreed upon at the initial meeting, and that any significant change will be discussed in advance with the team to coordinate new expectations||
-| Disputes between team members  | Low      |High| Ensure that all team members have some space to bring impact on the project.||
+| Disputes between team members  | Low      |High| Ensure that all team members have some space to bring impact on the project|Listen to each other|
 
 ## Development Environment & Technology
 We will develop our app for running on web browsers using Angular 2.4 , Firebase and some more tools that we will
