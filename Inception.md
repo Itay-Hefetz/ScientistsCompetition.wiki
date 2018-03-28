@@ -29,6 +29,7 @@ Our system is planned to include this web-pages:
 | Bugs during software testing near the project completion date  | Medium      |Medium| Perform software tests during all the development process|
 | Changes in customer requirements  |Medium|High| Ensure that the project is conducted as agreed upon at the initial meeting, and that any significant change will be discussed in advance with the team to coordinate new expectations|
 | Disputes between team members  | Low      |High| Ensure that all team members have some space to bring impact on the project|Listen to each other|
+| Firebase DB goes down| Low| High| The customer will maintain a backup server to keep a snapshot of all stored data|
 
 ## Development Environment & Technology
 We will develop our app for running on web browsers using Angular 2.4 , Firebase and some more tools that we will
