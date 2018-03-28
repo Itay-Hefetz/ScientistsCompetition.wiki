@@ -23,6 +23,8 @@ Our system is planned to include this web-pages:
    Excel tables with registered users.
 6. More points will definitely come through our development process.
 
+#We will break the project development into X stages
+
 ## Risk Management
 | Description of the risk  |probability|Severity| Response |
 | ------------------------ | --------- |-----| --------------- |
