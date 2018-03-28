@@ -23,7 +23,7 @@ Our system is planned to include this web-pages:
 
 ## Risk Management
 | Description of the risk  |probability|Severity| Response | Steps to reduce the risk |
-| ------------------------ | --------- |-----| --------------- |-----|
+| ------------------------ | --------- |-----| --------------- |------------------------|
 | Failure to meet target dates  | High      || Divide tasks between team members to meet the deadlines||
 | Lack of adequate knowledge for meeting client requierments| High|| Meeting with the client for a mutual expectations for the projects level and filling the lack of knowledge by the project team||
 | Servers unexpected errors  | Medium      || Technical risk, A meeting with the technical support to find ways of resolving the problem should we encounter a problem  ||
