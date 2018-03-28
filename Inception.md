@@ -24,10 +24,10 @@ Our system is planned to include this web-pages:
 ## Risk Management
 | Description of the risk  |probability|Severity| Response | Steps to reduce the risk |
 | ------------------------ | --------- |-----| --------------- |------------------------|
-| Failure to meet target dates  | High      || Divide tasks between team members to meet the deadlines||
-| Lack of adequate knowledge for meeting client requierments| High|| Meeting with the client for a mutual expectations for the projects level and filling the lack of knowledge by the project team||
+| Failure to meet target dates  | Medium      || Divide tasks between team members to meet the deadlines||
+| Lack of adequate knowledge for meeting client requierments| Medium|| Meeting with the client for a mutual expectations for the projects level and filling the lack of knowledge by the project team||
 | Servers unexpected errors  | Medium      || Technical risk, A meeting with the technical support to find ways of resolving the problem should we encounter a problem  ||
-| Bugs during software testing near the project completion date  | Medium      || Perform software testing near any changes made||
+| Bugs during software testing near the project completion date  | Medium      || Perform software tests during all the development process||
 | Changes in customer requirements  | Medium      || Ensure that the project is conducted as agreed upon at the initial meeting, and that any significant change will be discussed in advance with the team to coordinate new expectations||
 
 ## Development Environment & Technology
