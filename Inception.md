@@ -2,7 +2,7 @@
 The Product will be developed using the agile method, meaning that we will develop the product by 2 weeks iterations, 
 each iteration will include a new module.
 
-Our product will be developed using the Angular 2.4 environment for web applications.
+Our product will be developed using the Angular 2.5 environment for web applications.
 
 ## General Features List
 1. Secure login to the system.
