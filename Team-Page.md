@@ -28,4 +28,4 @@ We believe in full cooperation between our team members, with full equality and 
 
 ## Team communication
 We hold weekly meetings in which we discuss the development of the project. We discuss at these meetings tasks from the past week and we set goals for next one.
-communication between team members is done through our whatsappp project group, as well as through emails and Gitter chat.
+communication between team members is done through our whatsappp project group, as well as through emails and Gitter chat room.
