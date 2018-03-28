@@ -5,11 +5,13 @@ each iteration will include a new module.
 Our product will be developed using the Angular 2.4 environment for web applications.
 
 ## General Features List
-1. Secure form registration platform
-2. Group registration - allowing a teacher to register more than one student to the competition
-3. Interactive registration - informs user by e-mail about registration status
-4. Database management - allowing admins or supervisors to export registered users information to Excel sheets.
-5. Interactive and user friendly GUI
+1. Secure login to the system.
+2. Secure two stage form registration platform that is adapted for diffrent user types.
+4. File upload and download support (Office files).
+5. Group registration - allowing a teacher to register more than one student to the competition.
+6. Interactive registration - informs user by e-mail about registration status.
+7. Database management - allowing admins or supervisors to export registered users information to Excel sheets.
+8. Interactive and user friendly GUI.
  
 ## Initial Planning
 Our system is planned to include this web-pages:
