@@ -17,7 +17,7 @@ Our product will be developed using the Angular 2.5 environment for web applicat
 Our system is planned to include this web-pages:
 1. Login screen that allows user to securely login.
 2. If the user is recognized as new - registration form page will appear and then user will register.
-3. After registration, according to type of user (Teacher or student) - the system will ask to upload project files.
+3. After registration, according to type of user (Teacher or student) - the system will ask to upload project files and fill a form about the project.
 4. After successful or unsuccessful registration , user will get e-mail message respectively.
 5. As for admins or directors - we will provide a secure page where the user can download database information, such as
    Excel tables with registered users.
