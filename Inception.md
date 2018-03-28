@@ -55,3 +55,4 @@ We will use GIT platform
 Coding conventions according to JS, TS, HTML and CSS conventions.
 
 ## Use-case Diagram
+![](https://i.imgur.com/1Ml4kvM.png)
