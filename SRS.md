@@ -1,7 +1,7 @@
 ## SRS - Software Requirements Specification
 SRS document.
 
-A download link for the document can be found [HERE](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/SRS-ScientistsCompetition.docx?raw=true)
+A download link for the document can be found [Here](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/SRS-ScientistsCompetition.docx?raw=true)
 ## Prototype & Risks
 
 A part of the SRS stage, a prototype as been developed on WEB party program.
@@ -11,4 +11,4 @@ You can see our prototype [Here](https://proto-d8703.firebaseapp.com/#/screens/d
 
 When developing the prototype we realized some risks that should be handled:
 
-* The Project developed in Firebase database environment but the The clinet have is own database for use, so should be synchronized to work on the clint server.
+* The Project developed in Firebase database environment but the The clinet have is own database for use, so should be synchronized to work on the client server.
