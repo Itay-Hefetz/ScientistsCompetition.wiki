@@ -6,8 +6,8 @@ A download link for the document can be found [Here](https://github.com/Itay-Hef
 We developed a [prototype](https://proto-d8703.firebaseapp.com/#/screens/d12245cc-1680-458d-89dd-4f0d7fb22724) for our application using the "Justinmind Prototyper 8.3.1" software
 The prototype illustrates about 80% of the features that we will develop. The UI is agile and will be changed or adopted according to the customers requirements.  
 
-You can find our prototype [Here](https://proto-d8703.firebaseapp.com/#/screens/d12245cc-1680-458d-89dd-4f0d7fb22724)
-
 During the development of the prototype we found some risks that we should take care of:
 
 * The Project is developed in Firebase database environment although the client has its own database services. this should be synchronized allowing the customer to keep his preferred domain name
+
+It's important to mention that the customer is very open minded and because of the risk par
