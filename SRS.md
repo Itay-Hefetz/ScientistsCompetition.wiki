@@ -11,4 +11,4 @@ You can see our prototype [Here](https://proto-d8703.firebaseapp.com/#/screens/d
 
 When developing the prototype we realized some risks that should be handled:
 
-* The Project developed in Firebase database environment but the The clinet have is own database for use, so should be synchronized to work on the client server.
+* The Project is developed in Firebase database environment although the client has its own database services. this should be synchronized allowing the customer to keep his preferred domain name
