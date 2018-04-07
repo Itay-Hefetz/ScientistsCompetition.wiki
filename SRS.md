@@ -3,7 +3,7 @@
 A download link for the document can be found [Here](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/SRS-ScientistsCompetition.docx?raw=true)
 ## Prototype & Risks
 
-We developed a prototype for our application using the "Justinmind Prototyper 8.3.1" software
+We developed a [prototype](https://proto-d8703.firebaseapp.com/#/screens/d12245cc-1680-458d-89dd-4f0d7fb22724) for our application using the "Justinmind Prototyper 8.3.1" software
 The prototype illustrates about 80% of the features that we will develop. The UI is agile and will be changed or adopted according to the customers requirements.  
 
 You can find our prototype [Here](https://proto-d8703.firebaseapp.com/#/screens/d12245cc-1680-458d-89dd-4f0d7fb22724)
