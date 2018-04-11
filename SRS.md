@@ -17,5 +17,5 @@ During the development of the prototype we found some risks that we should take 
 | # |      Issue      | |
 |---|-----------------| ---------- |
 | 1 | Client review of prototype |In Progress|
-| 2 | Adding SRS functional\nonfunctional list | |
-| 3 | Update in project tab | |
+| 2 | Adding SRS functional\nonfunctional list | In Progress||
+| 3 | Update in project tab | Done|
