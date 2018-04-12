@@ -1,26 +1,54 @@
-## SDS - Software Design Specification
+# SDS - Software Design Specification
 
-### Table of content
+## Table of content
 1. Introduction Document Goals.
 2. Main Goals.
 3. Main Product Features & Capabilities.
-4. 
+4. Related Documentation
+5. UML Modeling
 
-### Introduction Document Goals
+   * Deployment Diagrams
+   * Class Diagrams
+6. Persistence 
+7. Non-functional Requirements
+8. Initial Test Plan (optional)
+
+## Introduction Document Goals
 
 This document will describe the architecture and design  of the project Web application. Will show the structure of the various classes and provide several views of the system design to facilitate communication and understanding of the system.
 He intends to capture and pass on the significant architectural and design decisions made for this project.
 
-### Main Goals
+## Main Goals
 1. Planning the system correctly and efficiently.
 2. Preparing an orderly structure so that we can write a clean code divided into organized structures.
 3. To set an anchor for the readiness of our functional application.
 4. Check the correctness of the structure.
 
-### Main Product Features & Capabilities
+## Main Product Features & Capabilities
 
-| # |      Main Capabillty      | Capability Description |
-|---|-----------------| ---------- |
-| 1 |  | |
-| 2 |  | |
-| 3 |  | |
+| # |      Main Capabillty      | Capability Description | Risks Levels |
+|---|-----------------| ---------- | ----------|
+| 1 | Register to the system | Students need to be able to register to the system for submitting theit work | High |
+| 2 | Uploading projects | The student that was signed-up should be able to upload is project | Medium |
+| 3 | Destribute projects that was submited by students |  The manager should be able to devide the work between the checker by the fiels of the project | Medium |
+| 4 | Teacher recommendation upload file | The guiding teacher can be able to upload a recommendation for the project that he responsible for | Medium |
+| 5 | Giving review for the projects | The checker can add his review for the project without the students see it | Medium |
+| 6 | Managing Competition | The manager can open/close/edit competition | High |
+| 7 | Creating Users | The manager create  user for checkers | Low |
+| 8 | Exporting Data into Excel Sheets | The manager can export all of the data in the competition (Name/Projects/Reviws) | Low |
+| 9 | Login to the System | Any user can be avle to login by email and password to enter his main page| High |
+
+
+## Related Documentation
+
+   * [Risk Management](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/inception#risk-management)
+
+## UML Modeling
+
+### Deployment Diagrams
+### Class Diagrams
+
+
+## Persistence 
+## Non-functional Requirements
+## Initial Test Plan (optional)
