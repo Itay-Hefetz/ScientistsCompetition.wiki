@@ -68,3 +68,17 @@ He intends to capture and pass on the significant architectural and design decis
  *	The Web-app will send/receive data automatically with the database.
  *	User authentication will be maintained by the Firebase authentication system.
 ## Non-functional Requirements
+1.	security - The information stored in the database server will be encrypted via Firebase service. Only registered users, will get access to the application data, and perform I/O operations, according to their permissions.                              
+
+2.	maintainability – Users with Admin/Master permissions can manage all registration system settings, including:
+
+•	Users management
+•	Competitions management
+•	Export all available information 
+
+3.	usability - The application will be designed in a user-friendly format that include:
+•	modern designed web pages 
+•	registration progress-bar
+•	Generating mail messages with project status 
+•	clear instructions for registration at each step
+•	For managers – simple but useful management tools
