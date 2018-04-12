@@ -6,11 +6,12 @@
 3. [Main Product Features & Capabilities.](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#main-product-features--capabilities)
 4. [Related Documentation](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#related-documentation)
 5. [UML Modeling](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#uml-modeling)
-
+   * [CRC Cards](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#crc-cards)
    * [Deployment Diagrams](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#deployment-diagrams)
    * [Class Diagrams](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#class-diagrams)
    * [State Charts Diagrams](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS/#state-chart-diagrams)
    * [Sequence Diagrams](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS/#sequence-diagrams)
+   
 6. [Persistence.](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#persistence)
 7. [Non-functional Requirements.](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#non-functional-requirements)
 
@@ -45,6 +46,7 @@ He intends to capture and pass on the significant architectural and design decis
    * [Risk Management](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/inception#risk-management)
 
 ## UML Modeling
+### CRC Cards
 
 ### Deployment Diagrams
 ![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/Deployment%20chart.png)
