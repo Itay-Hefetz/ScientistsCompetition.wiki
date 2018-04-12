@@ -1,17 +1,17 @@
 # SDS - Software Design Specification
 
 ## Table of content
-1. [Introduction Document Goals.](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#IntroductionDocumentGoals.)
-2. [Main Goals.](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS)
-3. [Main Product Features & Capabilities.](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS)
-4. [Related Documentation](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS)
-5. [UML Modeling](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS)
+1. [Introduction Document Goals.](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#introduction-document-goals)
+2. [Main Goals.](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#main-goals)
+3. [Main Product Features & Capabilities.](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#main-product-features--capabilities)
+4. [Related Documentation](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#related-documentation)
+5. [UML Modeling](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#uml-modeling)
 
-   * Deployment Diagrams
-   * Class Diagrams
-6. [Persistence.](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS)
-7. [Non-functional Requirements.](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS)
-8. [Initial Test Plan (optional).](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS)
+   * [Deployment Diagrams](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#deployment-diagrams)
+   * [Class Diagrams](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#class-diagrams)
+6. [Persistence.](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#persistence)
+7. [Non-functional Requirements.](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#non-functional-requirements)
+8. [Initial Test Plan (optional).](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#initial-test-plan-optional)
 
 ## Introduction Document Goals
 
