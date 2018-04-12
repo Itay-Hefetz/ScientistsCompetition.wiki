@@ -62,6 +62,8 @@ He intends to capture and pass on the significant architectural and design decis
 ![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/Manager%20Sequence%20diagram.jpeg)
 ![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/Student%20Sequence%20Diagram.jpeg)
 ## Persistence 
- * The System all data will be saved in the Scients Museum servers along side the Firebase Database server.
- * 
+ *	The application's data including registered users, student projects, project files, teacher recommendations and 
+ checkers review will be stored in a Google’s Firebase database service.
+ *	The Web-app will send/receive data automatically with the database.
+ *	User authentication will be maintained by the Firebase authentication system.
 ## Non-functional Requirements
