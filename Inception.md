@@ -35,14 +35,14 @@ Stage III:
 Develop the administrator environment (Database and users management) that will allow admins to manage and analyze the registration system.
 
 ## Risk Management
-| Description of the risk  |probability|Severity| Response |
-| ------------------------ | --------- |-----| --------------- |
-| Failure to meet target dates  | Medium      | High | Divide tasks between team members to meet the deadlines|
-| Lack of adequate knowledge for meeting client requierments| Medium|Low| Meeting with the client for a mutual expectations for the projects level and filling the lack of knowledge by the project team|
-| Bugs during software testing near the project completion date  | Medium      |Medium| Perform software tests during all the development process|
-| Changes in customer requirements  |Medium|High| Ensure that the project is conducted as agreed upon at the initial meeting, and that any significant change will be discussed in advance with the team to coordinate new expectations|
-| Disputes between team members  | Low      |High| Ensure that all team members have some space to bring impact on the project|Listen to each other|
-| Firebase DB goes down| Low| High| The customer will maintain a backup server to keep a snapshot of all stored data|
+| Description of the risk  |probability|Severity| Response | Steps to reduce risk |
+| ------------------------ | --------- |-----| --------------- |---------------|
+| Failure to meet target dates  | Medium      | High | Divide tasks between team members to meet the deadlines| Using Kanban Board for organized and quick work on tasks.|
+| Lack of adequate knowledge for meeting client requierments| Medium|Low| Meeting with the client for a mutual expectations for the projects level and filling the lack of knowledge by the project team| Meeting the client and hearing their deamends and matching them by building prototype. |
+| Bugs during software testing near the project completion date  | Medium      |Medium| Perform software tests during all the development process| Validation testing in the end of every Kanaban task completed. |
+| Changes in customer requirements  |Medium|High| Ensure that the project is conducted as agreed upon at the initial meeting, and that any significant change will be discussed in advance with the team to coordinate new expectations| Keeping constant contact with the client to know about any change in deamend. |
+| Disputes between team members  | Low      |High| Ensure that all team members have some space to bring impact on the project| Keep it cool |
+| Firebase DB goes down| Low| High| The customer will maintain a backup server to keep a snapshot of all stored data| Beckup the project in every iteration.  |
 
 ## Development Environment & Technology
 We will develop our app for running on web browsers using Angular 2.5 , Bootstrap, Material, Firebase and some more tools that we will
