@@ -13,7 +13,6 @@
    * [Sequence Diagrams](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS/#sequence-diagrams)
 6. [Persistence.](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#persistence)
 7. [Non-functional Requirements.](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#non-functional-requirements)
-8. [Initial Test Plan (optional).](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#initial-test-plan-optional)
 
 ## Introduction Document Goals
 
@@ -66,4 +65,3 @@ He intends to capture and pass on the significant architectural and design decis
  * The System all data will be saved in the Scients Museum servers along side the Firebase Database server.
  * 
 ## Non-functional Requirements
-## Initial Test Plan (optional)
