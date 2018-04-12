@@ -6,11 +6,11 @@
 3. [Main Product Features & Capabilities.](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#main-product-features--capabilities)
 4. [Related Documentation](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#related-documentation)
 5. [UML Modeling](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#uml-modeling)
-   * [CRC Cards](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#crc-cards)
-   * [Deployment Diagram](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#deployment-diagrams)
-   * [Class Diagram](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#class-diagrams)
+   * [Class Diagram](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#class-diagrams)   
    * [State Charts Diagrams](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS/#state-chart-diagrams)
    * [Sequence Diagrams](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS/#sequence-diagrams)  
+   * [CRC Cards](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#crc-cards)
+   * [Deployment Diagram](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#deployment-diagrams)
 6. [Persistence.](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#persistence)
 7. [Non-functional Requirements.](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#non-functional-requirements)
 
@@ -45,12 +45,10 @@ He intends to capture and pass on the significant architectural and design decis
    * [Risk Management](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/inception#risk-management)
 
 ## UML Modeling
-### CRC Cards
-
-### Deployment Diagram
-![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/Deployment%20chart.png)
 ### Class Diagram
 ![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/Class%20Diagram.jpeg)
+
+
 ### State Chart Diagrams
 #### Checker State Chart Diagram
 ![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/State%20Chart%20Checker.png)
@@ -61,7 +59,13 @@ He intends to capture and pass on the significant architectural and design decis
 ### Sequence Diagrams
 
 ![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/Manager%20Sequence%20diagram.jpeg)
+
 ![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/Student%20Sequence%20Diagram.jpeg)
+
+### CRC Cards
+
+### Deployment Diagram
+![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/Deployment%20chart.png)
 ## Persistence 
  *	The application's data including registered users, student projects, project files, teacher recommendations and 
  checkers review will be stored in a Google’s Firebase database service.
