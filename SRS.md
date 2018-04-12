@@ -9,6 +9,7 @@ The prototype illustrates about 80% of the features that we will develop. The UI
 During the development of the prototype we found some risks that we should take care of:
 
 * The Project is developed in Firebase database environment although the client has its own database services. this should be synchronized allowing the customer to keep his preferred domain name
+*Firebase data for free deployment is limited to 100MB per day and therefor a subscription will be offered to the organization.
 
 ## Review and Summary
 
