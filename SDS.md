@@ -9,6 +9,8 @@
 
    * [Deployment Diagrams](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#deployment-diagrams)
    * [Class Diagrams](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#class-diagrams)
+   * [State Charts Diagrams](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS/#state-chart-diagrams)
+   * [Sequence Diagrams](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS/#sequence-diagrams)
 6. [Persistence.](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#persistence)
 7. [Non-functional Requirements.](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#non-functional-requirements)
 8. [Initial Test Plan (optional).](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#initial-test-plan-optional)
@@ -46,9 +48,22 @@ He intends to capture and pass on the significant architectural and design decis
 ## UML Modeling
 
 ### Deployment Diagrams
+![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/Deployment%20chart.png)
 ### Class Diagrams
+![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/Class%20Diagram.jpeg)
+### State Chart Diagrams
+#### Checker State Chart Diagram
+![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/State%20Chart%20Checker.png)
+#### Manager State Chart Diagram
+![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/State%20Chart%20Manager.png)
+#### Teacher State Chart Diagram
+![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/State%20Chart%20Student%20%26%20Teacher.jpeg)
+### Sequence Diagrams
 
-
+![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/Manager%20Sequence%20diagram.jpeg)
+![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/Student%20Sequence%20Diagram.jpeg)
 ## Persistence 
+ * The System all data will be saved in the Scients Museum servers along side the Firebase Database server.
+ * 
 ## Non-functional Requirements
 ## Initial Test Plan (optional)
