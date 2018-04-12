@@ -7,8 +7,8 @@
 4. [Related Documentation](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#related-documentation)
 5. [UML Modeling](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#uml-modeling)
    * [CRC Cards](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#crc-cards)
-   * [Deployment Diagrams](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#deployment-diagrams)
-   * [Class Diagrams](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#class-diagrams)
+   * [Deployment Diagram](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#deployment-diagrams)
+   * [Class Diagram](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#class-diagrams)
    * [State Charts Diagrams](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS/#state-chart-diagrams)
    * [Sequence Diagrams](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS/#sequence-diagrams)  
 6. [Persistence.](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#persistence)
@@ -47,9 +47,9 @@ He intends to capture and pass on the significant architectural and design decis
 ## UML Modeling
 ### CRC Cards
 
-### Deployment Diagrams
+### Deployment Diagram
 ![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/Deployment%20chart.png)
-### Class Diagrams
+### Class Diagram
 ![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/Class%20Diagram.jpeg)
 ### State Chart Diagrams
 #### Checker State Chart Diagram
