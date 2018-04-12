@@ -56,6 +56,8 @@ He intends to capture and pass on the significant architectural and design decis
 ![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/State%20Chart%20Manager.png)
 #### Student & Teacher State Chart Diagram
 ![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/State%20Chart%20Student%20%26%20Teacher.jpeg)
+\
+\
 ### Sequence Diagrams
 ![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/Manager%20Sequence%20diagram.jpeg)
 \
