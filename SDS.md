@@ -1,7 +1,7 @@
 # SDS - Software Design Specification
 
 ## Table of content
-1. [Introduction Document Goals.](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS)
+1. [Introduction Document Goals.](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#IntroductionDocumentGoals.)
 2. [Main Goals.](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS)
 3. [Main Product Features & Capabilities.](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS)
 4. [Related Documentation](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS)
