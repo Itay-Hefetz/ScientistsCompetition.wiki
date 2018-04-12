@@ -65,7 +65,7 @@ He intends to capture and pass on the significant architectural and design decis
 ![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/Student%20Sequence%20Diagram.jpeg)
 
 ### CRC Cards
-
+![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/CRC%20Chart.jpeg)
 ### Deployment Diagram
 ![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/Deployment%20chart.png)
 ## Persistence 
