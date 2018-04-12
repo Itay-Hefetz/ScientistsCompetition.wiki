@@ -10,8 +10,7 @@
    * [Deployment Diagrams](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#deployment-diagrams)
    * [Class Diagrams](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#class-diagrams)
    * [State Charts Diagrams](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS/#state-chart-diagrams)
-   * [Sequence Diagrams](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS/#sequence-diagrams)
-   
+   * [Sequence Diagrams](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS/#sequence-diagrams)  
 6. [Persistence.](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#persistence)
 7. [Non-functional Requirements.](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#non-functional-requirements)
 
