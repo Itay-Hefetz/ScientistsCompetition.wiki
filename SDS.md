@@ -6,10 +6,10 @@
 3. [Main Product Features & Capabilities.](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#main-product-features--capabilities)
 4. [Related Documentation](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#related-documentation)
 5. [UML Modeling](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#uml-modeling)
-   * [Class Diagram](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#class-diagrams)   
+   * [Class Diagram](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#class-diagrams)  
+   * [CRC Cards](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#crc-cards) 
    * [State Charts Diagrams](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS/#state-chart-diagrams)
    * [Sequence Diagrams](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS/#sequence-diagrams)  
-   * [CRC Cards](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#crc-cards)
    * [Deployment Diagram](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#deployment-diagrams)
 6. [Persistence.](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#persistence)
 7. [Non-functional Requirements.](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#non-functional-requirements)
@@ -53,8 +53,11 @@ He intends to capture and pass on the significant architectural and design decis
 
 ### State Chart Diagrams
 #### Checker State Chart Diagram
+![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/State%20Chart%20Checker.png)
 #### Manager State Chart Diagram
+![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/State%20Chart%20Manager.png)
 #### Student & Teacher State Chart Diagram
+![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/State%20Chart%20Student%20%26%20Teacher.png)
 
 
 ### Sequence Diagrams
