@@ -37,8 +37,8 @@ He intends to capture and pass on the significant architectural and design decis
 | 6 | Managing Competition | The manager can open/close/edit competition | High |
 | 7 | Creating Users | The manager create  user for checkers | Low |
 | 8 | Exporting Data into Excel Sheets | The manager can export all of the data in the competition (Name/Projects/Reviws) | Low |
-| 9 | Login to the System | Any user can be avle to login by email and password to enter his main page| High |
-
+| 9 | Login to the System | Any registered user will be able to login by email and password to his main page| High |
+| 10 | Sending status e-mails | The system will send auto emails for users to describe their project submission status. Admin can send his own e-mails too| Medium|
 
 ## Related Documentation
 
