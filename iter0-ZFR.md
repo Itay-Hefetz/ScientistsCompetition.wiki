@@ -8,12 +8,12 @@
 5. [links to issues and boards](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/iter0-ZFR/_edit#links-to-issues-and-boards)
 
 
-
-6. [Documentation](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/iter0-ZFR/_edit#documentation)
-7. [Meeting Summaries](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/iter0-ZFR/_edit#meeting-summaries)
-8. [Retrospective](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/iter0-ZFR/_edit#retrospective)
-9. [Process, Methods & Tools](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/iter0-ZFR/_edit#process-methods--tools)
-10. [Next Iteration Planning](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/iter0-ZFR/_edit#next-iteration-planning)
+6. [Prototype](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/iter0-ZFR/_edit#documentation)
+7. [Documentation](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/iter0-ZFR/_edit#documentation)
+8. [Meeting Summaries](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/iter0-ZFR/_edit#meeting-summaries)
+9. [Retrospective](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/iter0-ZFR/_edit#retrospective)
+10. [Process, Methods & Tools](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/iter0-ZFR/_edit#process-methods--tools)
+11. [Next Iteration Planning](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/iter0-ZFR/_edit#next-iteration-planning)
 
 
 ## Iteration Goals
@@ -31,22 +31,22 @@ The ZFR contains:
 ## Team Roles
 
 ## User Stories
-   * US1 Student will be able to register to the system.
-   * US2 Student will be able to login into the system.
-   * US3 Teacher will be able to register to the system.
-   * US4 Teacher will be able to login into the system.
-   * US5 Student will be able to upload a project file.
-   * US6 Manager will be able to login into the system.
-   * US7 Checker will be able to login into the system.
-   * US8 Manager will be able to create new users.
-   * US9 Manager will be able to view and update projects.
-   * US10 Manager will be able to view Students details.
-   * US11 Manager will be able to assigned projects to the Checkers.
-   * US12 Manager will be able to send messages to the users.
-   * US13 Manager will be able to export data.
-   * US12 Manager will be able to view and update competitions.
-   * US14 Teacher will be able to add recommendation.
-   * US15 Checker will be able to add project feedback.
+   * **US1** - Student will be able to register to the system.
+   * **US2** - Student will be able to login into the system.
+   * **US3** - Teacher will be able to register to the system.
+   * **US4** - Teacher will be able to login into the system.
+   * **US5** - Student will be able to upload a project file.
+   * **US6** - Manager will be able to login into the system.
+   * **US7** - Checker will be able to login into the system.
+   * **US8** - Manager will be able to create new users.
+   * **US9** - Manager will be able to view and update projects.
+   * **US10** - Manager will be able to view Students details.
+   * **US11** - Manager will be able to assigned projects to the Checkers.
+   * **US12** - Manager will be able to send messages to the users.
+   * **US13** - Manager will be able to export data.
+   * **US12** - Manager will be able to view and update competitions.
+   * **US14** - Teacher will be able to add recommendation.
+   * **US15** - Checker will be able to add project feedback.
  
 ## Task Management
 ### Iteration 1 - Student/Teacher registration & Login :
@@ -77,7 +77,7 @@ The ZFR contains:
    22/04/2018
 
 ### Screen shots
-
+## [Prototype]()
 ## Documentation
 
 Relevant docs. diagrams
