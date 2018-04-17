@@ -44,24 +44,24 @@ The ZFR contains:
    * **US11** - Manager will be able to assigned projects to the Checkers.
    * **US12** - Manager will be able to send messages to the users.
    * **US13** - Manager will be able to export data.
-   * **US12** - Manager will be able to view and update competitions.
-   * **US14** - Teacher will be able to add recommendation.
-   * **US15** - Checker will be able to add project feedback.
-   * **US16** - Teacher will be able to view & update his students projects. 
+   * **US14** - Manager will be able to view and update competitions.
+   * **US15** - Teacher will be able to add recommendation.
+   * **US16** - Checker will be able to add project feedback.
+   * **US17** - Teacher will be able to view & update his students projects. 
  
 ## Task Management
-### Iteration 1 - Student/Teacher registration & Login :
+### Iteration 1 - Student/Teacher registration & Login:
    * US1, US3: Student/Teacher registration page - **allow Student/Teacher to register**          
    * US2, US4: Student/Teacher validate the data was received through Firebase- **Store user registration data in database**
    * US1-US6: Create Login page and allow login with registered users - **validation through Firebase**
 
 ### Iteration 2 - Student/Teacher home page & project upload page:
-   * US7, US16, US14: creating Student/Teacher home page .
-   * US7: creating project upload page .
+   * US7, US16, US14: creating Student/Teacher home page.
+   * US7: creating project upload page - **store project file and data in database**
 
-### Iteration 3 - Checker home page & Manager home page and tools
-   * creating Checker home page 
-   * creating Manager home page
+### Iteration 3 - Checker home page & Manager home page and tools:
+   * US5, US15: creating Checker home page. 
+   * US6, US8-US12creating Manager home page
    * allow the Manager to create new users.
    * connecting Checker to projects.
 
