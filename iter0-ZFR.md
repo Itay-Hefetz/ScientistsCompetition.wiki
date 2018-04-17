@@ -89,6 +89,9 @@ The ZFR contains:
 
 ## Process, Methods & Tools
 
-## Next Iteration Planning
-   
-Link to [Iter1-MVP-ScientistsCompetition](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter1-MVP) page
+## [Next Iteration Planning](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter1-MVP)
+In the next iteration, the following functionality will be finished:
+### Iteration 1 - Student/Teacher registration & Login:
+   * US1, US3: Student/Teacher registration page - **allow Student/Teacher to register**.          
+   * US2, US4: Student/Teacher validate the data was received through Firebase- **Store user registration data in database**.
+   * US1-US6: Create Login page and allow login with registered users - **validation through Firebase**.
