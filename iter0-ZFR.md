@@ -35,9 +35,9 @@ The ZFR contains:
    * **US2** - Student will be able to login into the system.
    * **US3** - Teacher will be able to register to the system.
    * **US4** - Teacher will be able to login into the system.
-   * **US5** - Student will be able to upload a project file.
+   * **US5** - Checker will be able to login into the system.
    * **US6** - Manager will be able to login into the system.
-   * **US7** - Checker will be able to login into the system.
+   * **US7** - Student will be able to upload a project file.
    * **US8** - Manager will be able to create new users.
    * **US9** - Manager will be able to view and update projects.
    * **US10** - Manager will be able to view Students details.
@@ -47,17 +47,17 @@ The ZFR contains:
    * **US12** - Manager will be able to view and update competitions.
    * **US14** - Teacher will be able to add recommendation.
    * **US15** - Checker will be able to add project feedback.
+   * **US16** - Teacher will be able to view & update his students projects. 
  
 ## Task Management
 ### Iteration 1 - Student/Teacher registration & Login :
-   * US1,US3: Student/Teacher registration page - **Sign up**
-              allow Student/Teacher to register 
-   * US2,US4: Student/Teacher validate the data was received through Firebase- **Store user registration data in database**
-   * create Login page and allow login with registered users , validation through Firebase
+   * US1, US3: Student/Teacher registration page - **allow Student/Teacher to register**          
+   * US2, US4: Student/Teacher validate the data was received through Firebase- **Store user registration data in database**
+   * US1-US6: Create Login page and allow login with registered users - **validation through Firebase**
 
 ### Iteration 2 - Student/Teacher home page & project upload page:
-   * creating Student/Teacher home page .
-   * creating project upload page .
+   * US7, US16, US14: creating Student/Teacher home page .
+   * US7: creating project upload page .
 
 ### Iteration 3 - Checker home page & Manager home page and tools
    * creating Checker home page 
