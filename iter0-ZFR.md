@@ -78,9 +78,12 @@ The ZFR contains:
 
 ### Screen shots
 ## [Prototype](https://proto-d8703.firebaseapp.com/#/screens/d12245cc-1680-458d-89dd-4f0d7fb22724)
+   We updated the prototype according to the client feedback. 
 ## Documentation
-
-Relevant docs. diagrams
+   * [Main task board](https://github.com/Itay-Hefetz/ScientistsCompetition/projects/4)
+   * [Issues](https://github.com/Itay-Hefetz/ScientistsCompetition/issues)
+   * [User manual](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/User-Manual)
+   * [SRS](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SRS)
 
 ## Meeting Summaries
 
