@@ -1,24 +1,58 @@
 # Iteration 0 - Zero Feature Release
 
-## Content
+## Table of content
+1. [Iteration Goals](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/iter0-ZFR/_edit#iteration-goals)
+2. [Team Roles](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/iter0-ZFR/_edit#team-roles)
+3. [Task Management](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/iter0-ZFR/_edit#task-management)
+4. [links to issues and boards](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/iter0-ZFR/_edit#links-to-issues-and-boards)
+5. [Documentation](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/iter0-ZFR/_edit#documentation)
+6. [Meeting Summaries](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/iter0-ZFR/_edit#meeting-summaries)
+7. [Retrospective](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/iter0-ZFR/_edit#retrospective)
+8. [Process, Methods & Tools](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/iter0-ZFR/_edit#process-methods--tools)
+9. [Next Iteration Planning](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/iter0-ZFR/_edit#next-iteration-planning)
 
-- Iteration Goals
-- Team Roles
-- Task Management
-- Documentation
-- Meeting Summaries
-- Retrospective
-- Process, Methods & Tools
-- Next Iteration Planning
-- Iteration Goals
+
+## Iteration Goals
+The 'ScientistsCompetition' project will be developed by the Agile method and will include a few rounds.
+The ZFR (Zero Feature Release), the first iteration, will focuse on the administrative organization and infrastructure without product supply. 
+The ZFR contains:
+
+1. List of User Stories that are sorted by the customer needs and divided by rounds.
+2. Exploring the necessary development tools: 
+   * Present prototype current state.
+   * start using Angular2 and Firebase. 
+   * Start using the version control system.
+3. The first iteration will be designed using the Scrum method.
 
 ## Team Roles
 
 ## Task Management
+### Iteration 1 - Student/Teacher registration & Login :
+   * US1,US3: Student/Teacher registration page - **Sign up**
+              allow Student/Teacher to register 
+   * US2,US4: Student/Teacher validate the data was received through Firebase- **Store user registration data in database**
+   * create Login page and allow login with registered users , validation through Firebase
 
-### links to issues and boards
+### Iteration 2 - Student/Teacher home page & project upload page:
+   * creating Student/Teacher home page .
+   * creating project upload page .
+
+### Iteration 3 - Checker home page & Manager home page and tools
+   * creating Checker home page 
+   * creating Manager home page
+   * allow the Manager to create new users.
+   * connecting Checker to projects.
+
+### Iteration 4 - Manager tools
+   * view & update registered : Users,Project,competition
+   * sending project status message.
+   * Checkers management  
+   * data export.
+   
+### links to issues and [Boards](https://github.com/Itay-Hefetz/ScientistsCompetition/projects)
 
 ### Total Estimation
+   22/04/2018
 
 ### Screen shots
 
