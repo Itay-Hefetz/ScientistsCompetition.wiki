@@ -27,6 +27,9 @@ The ZFR contains:
 3. The first iteration will be designed using the Scrum method.
 
 ## Team Roles
+We believe that all our team members should contribute to the project in all aspects. so because
+of that, there will be no specific roles for team members. Every team mate will do everything and in each
+iteration we will change roles.
 
 ## User Stories
    * **US1** - Student will be able to register to the system.
