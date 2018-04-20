@@ -89,6 +89,9 @@ Each iteration estimation is set in each [milestone](https://github.com/Itay-Hef
 ## Retrospective
 
 ## Process, Methods & Tools
+* Visual Studio Code
+* Firebase Database
+* angular
 
 ## [Next Iteration Planning](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter1-MVP)
 In the next iteration, the following functionality will be finished:
