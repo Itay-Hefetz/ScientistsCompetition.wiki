@@ -61,15 +61,15 @@ iteration we will change roles.
    * US7: creating project upload page - **store project file and data in database**.
 
 ### Iteration 3 - Checker home page & Manager home page and tools:
-   * US5, US16: creating Checker home page. 
+   * US5, US16 - First Part: creating Checker home page. 
    * US6, US8-US14: creating Manager home page.
    * US8: allow the Manager to create new users.
-   * US11: connecting Checker to projects.
+   * US11 - First part: connecting Checker to projects.
 
 ### Iteration 4 - Manager tools:
    * US14: view & update Projects and competitions - **only registered users**.
    * US12: sending project status message.
-   * US11, US16: Checkers management.  
+   * US11 - Second Part, US16 - Second Part: Checkers management.  
    * US13: data export- **Excel files**.
    
 ### links to issues and [Boards](https://github.com/Itay-Hefetz/ScientistsCompetition/projects)
