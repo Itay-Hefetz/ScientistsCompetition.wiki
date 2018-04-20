@@ -75,7 +75,7 @@ iteration we will change roles.
 ### links to [issues](https://github.com/Itay-Hefetz/ScientistsCompetition/issues) and [Kanban Board](https://github.com/Itay-Hefetz/ScientistsCompetition/projects/4)
 
 ### Total Estimation
-Each iteration estimation is set in each [milestone]https://github.com/Itay-Hefetz/ScientistsCompetition/milestones
+Each iteration estimation is set in each [milestone](https://github.com/Itay-Hefetz/ScientistsCompetition/milestones)
 ## [Prototype](https://proto-d8703.firebaseapp.com/#/screens/d12245cc-1680-458d-89dd-4f0d7fb22724)
    We updated the prototype according to the client feedback. 
 ## Documentation
