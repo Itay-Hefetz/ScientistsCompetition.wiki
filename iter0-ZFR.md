@@ -72,7 +72,7 @@ iteration we will change roles.
    * US11 - Second Part, US16 - Second Part: Checkers management.  
    * US13: data export- **Excel files**.
    
-### links to [issues](https://github.com/Itay-Hefetz/ScientistsCompetition/issues) and [Boards](https://github.com/Itay-Hefetz/ScientistsCompetition/projects)
+### links to [issues](https://github.com/Itay-Hefetz/ScientistsCompetition/issues) and [Kanban Board](https://github.com/Itay-Hefetz/ScientistsCompetition/projects/4)
 
 ### Total Estimation
    22/04/2018
