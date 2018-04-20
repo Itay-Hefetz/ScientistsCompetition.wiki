@@ -76,8 +76,8 @@ iteration we will change roles.
 
 ### Total Estimation
 Each iteration estimation is set in each [milestone](https://github.com/Itay-Hefetz/ScientistsCompetition/milestones)
-## [Prototype](https://proto-d8703.firebaseapp.com/#/screens/d12245cc-1680-458d-89dd-4f0d7fb22724)
-   We updated the prototype according to the client feedback. 
+## Prototype
+   We updated the [prototype](https://proto-d8703.firebaseapp.com/#/screens/d12245cc-1680-458d-89dd-4f0d7fb22724) according to clients feedback. For now it includes all systems screen excluding only the specific screens of management page 
 ## Documentation
    * [Main task board](https://github.com/Itay-Hefetz/ScientistsCompetition/projects/4)
    * [Issues](https://github.com/Itay-Hefetz/ScientistsCompetition/issues)
