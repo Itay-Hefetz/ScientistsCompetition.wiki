@@ -72,12 +72,11 @@ iteration we will change roles.
    * US11 - Second Part, US16 - Second Part: Checkers management.  
    * US13: data export- **Excel files**.
    
-### links to issues and [Boards](https://github.com/Itay-Hefetz/ScientistsCompetition/projects)
+### links to [issues](https://github.com/Itay-Hefetz/ScientistsCompetition/issues) and [Boards](https://github.com/Itay-Hefetz/ScientistsCompetition/projects)
 
 ### Total Estimation
    22/04/2018
 
-### Screen shots
 ## [Prototype](https://proto-d8703.firebaseapp.com/#/screens/d12245cc-1680-458d-89dd-4f0d7fb22724)
    We updated the prototype according to the client feedback. 
 ## Documentation
