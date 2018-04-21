@@ -1,5 +1,6 @@
-## Iteration 1 - Student/Teacher registration & Login:
-**In this iteration we are planning to**
+## Iteration 1 - Minimum viable product
+
+**In this iteration we are planning to allow student/teacher registration and login verification**
    * [Create user registration web page](https://github.com/Itay-Hefetz/ScientistsCompetition/issues/6)
       * Student registration to the system (US1)
       * Teacher registration to the system (US3)
