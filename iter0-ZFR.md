@@ -85,9 +85,10 @@ Each iteration estimation is set in each [milestone](https://github.com/Itay-Hef
    * [SRS](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SRS)
 
 ## Meeting Summaries
+Each meeting summary and reviews can be found in the respective iteration documentation page on the wiki starting from the first iteration.
 
 ## Retrospective
-
+Retrospective information will be relevant from the first iteration forward
 ## Process, Methods & Tools
 * Visual Studio Code
 * Firebase Database
