@@ -5,11 +5,22 @@ The system supports registration of new students or teacher, participants progre
 With this software, the competition participants and management will be able to get or set all the information they need in easy and comfortable way.
 
 ## How to use the product
-Each user have their own permissions. To see each user capabilities of the system, go to the relevant paragraph.
-Student
-Teacher
-Checker
-Manager
+Each user have their own permissions. To see each user capabilities of the system, go to the relevant paragraph.  
+Student  
+Teacher  
+Checker  
+Manager  
+
+### Login
+Log in required to have a valid user in the system.   
+Insert the username and password to the correct fields in the sign in page and press login.
+### Student
+Student how wants to participate in the competition need to sign in to the system and after it can login by user name and password.  
+The student user supports:  
+* uploading a new project  
+* update personal details or project information  
+* view his status in the competition  
+* get massages and notifications from the management
 
 ## Contact information
 Found a bug? Want to suggest a new feature? Awesome!
