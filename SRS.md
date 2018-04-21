@@ -22,5 +22,5 @@ some minor things that will be described below
 | # |      Issue      | |
 |---|-----------------| ---------- |
 | 1 | Client review of prototype |In Progress|
-| 2 | Adding SRS functional\non-functional list | Done||
-| 3 | Update in project tab | Done|
+| 2 | Adding SRS functional\non-functional requirements list | Done||
+| 3 | Create the Kanban board | Done|
