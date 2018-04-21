@@ -32,6 +32,12 @@ The checker registration is by the manager that will provide an user name and pa
 * Upload a review for each project
 * Get massages and notifications from the management
 ### Manager
+Manager is registered to the system.  The manager user supports: 
+* Create users 
+* View users information
+* Upload users information
+* Export competition information
+* Send massages and notifications one or more users
 
 ## Contact information
 Found a bug? Want to suggest a new feature? Awesome!
