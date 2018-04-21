@@ -22,5 +22,5 @@ In our repository, go to RegistrationWebApp folder, inside you will find:
 ## Technical Support and Bugs
 For any issues and technical support, you can contact us with the contact information on the next page: [Team page](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Team-Page)
 
-## Project lisence
+## Project licsence
 Our code is an open source code with copyrights to JCE.
