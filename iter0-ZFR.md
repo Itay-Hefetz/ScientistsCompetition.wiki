@@ -84,17 +84,17 @@ Each iteration estimation is set in each [milestone](https://github.com/Itay-Hef
    * [User manual](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/User-Manual)
    * [SRS](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SRS)
 
-## Meeting Summaries
+### Meeting Summaries
 Each meeting summary and reviews can be found in the respective iteration documentation page on the wiki starting from the first iteration.
 
-## Retrospective
+### Retrospective
 Retrospective information will be relevant from the first iteration forward
 ## Process, Methods & Tools
 * Visual Studio Code
 * Firebase Database
 * angular
 
-## [Next Iteration Planning](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter1-MVP)
+### [Next Iteration Planning](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter1-MVP)
 In the next iteration, the following functionality will be finished:
 ### Iteration 1 - Student/Teacher registration & Login:
    * US1, US3: Student/Teacher registration page - **allow Student/Teacher to register**.          
