@@ -13,6 +13,10 @@ During the development of the prototype we found some risks that we should take 
 
 ## Review and Summary
 
+After meeting with Eran Hadad for review, he was impressed by the document 
+and didn't have any special comments or remarks to say. Although he said that we should change
+some minor things that will be described below
+
 ### Post review SRS tasks
 
 | # |      Issue      | |
