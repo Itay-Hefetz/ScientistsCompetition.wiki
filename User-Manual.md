@@ -5,15 +5,17 @@ The system supports registration of new students or teacher, participants progre
 With this software, the competition participants and management will be able to get or set all the information they need in easy and comfortable way.
 
 ## How to use the product
-Each user have their own permissions. To see each user capabilities of the system, go to the relevant paragraph.  
-[Student](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/user-manualr#Student)
+### Login
+Log in required to have a valid user in the system.   
+Insert the username and password to the correct fields in the sign in page and press login.
+
+Each user have their own permissions, to see each user capabilities of the system, go to the relevant paragraph:  
+[Student](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/user-manualr#Student)  
 [Teacher](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/user-manual#Teacher)  
 [Checker](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/user-manual#Checker)  
 [Manager](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/user-manual#Manager)  
 
-### Login
-Log in required to have a valid user in the system.   
-Insert the username and password to the correct fields in the sign in page and press login.
+
 ### Student
 Student how wants to participate in the competition need to sign in to the system and after it can login by user name and password.  
 The student user supports:  
