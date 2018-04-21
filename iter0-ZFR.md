@@ -99,7 +99,3 @@ Retrospective information will be relevant from the first iteration forward
 
 ## [Next Iteration Planning](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter1-MVP)
 The first iteration planning can be found [here](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter1-MVP)
-### Iteration 1 - Student/Teacher registration & Login:
-   * US1, US3: Student/Teacher registration page - **allow Student/Teacher to register**.          
-   * US2, US4: Student/Teacher validate the data was received through Firebase- **Store user registration data in database**.
-   * US1-US6: Create Login page and allow login with registered users - **validation through Firebase**.
