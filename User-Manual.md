@@ -1,4 +1,8 @@
 ## General information
+The application is a web application to the Scientists Competition participants.
+The system supports registration of new students or teacher, participants progress, checker account to review students projects, manager account to unify all the information in one place.
+
+With this software, the competition participants and management will be able to get or set all the information they need in easy and comfortable way.
 
 ## How to use the product
 
