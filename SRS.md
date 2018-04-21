@@ -1,6 +1,6 @@
 ## SRS - Software Requirements Specification
 
-A download link for the document can be found [Here](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/SRS-ScientistsCompetition.docx?raw=true)
+A download link for the document can be found [Here](https://github.com/Itay-Hefetz/ScientistsCompetition/tree/master/Documents/SRS-ScientistsCompetition.docx?raw=true)
 ## Prototype & Risks
 
 We developed a [prototype](https://proto-d8703.firebaseapp.com/#/screens/d12245cc-1680-458d-89dd-4f0d7fb22724) for our application using the "Justinmind Prototyper 8.3.1" software.
