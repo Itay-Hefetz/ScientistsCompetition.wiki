@@ -1,4 +1,4 @@
-# Iteration 1 - Student/Teacher registration & Login:
+## Iteration 1 - Student/Teacher registration & Login:
    * [Registration Page](https://github.com/Itay-Hefetz/ScientistsCompetition/issues/6)
       * Student registration to the system (US1)
       * Teacher registration to the system (US3)
