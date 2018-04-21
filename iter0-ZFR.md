@@ -95,7 +95,7 @@ Retrospective information will be relevant from the first iteration forward
 ## Process, Methods & Tools
 * Visual Studio Code
 * Firebase Database
-* angular
+* Angular
 
 ## Next Iteration Planning
 The first iteration planning can be found [here](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter1-MVP)
