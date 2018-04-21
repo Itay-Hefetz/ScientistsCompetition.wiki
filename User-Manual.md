@@ -5,6 +5,11 @@ The system supports registration of new students or teacher, participants progre
 With this software, the competition participants and management will be able to get or set all the information they need in easy and comfortable way.
 
 ## How to use the product
+Each user have their own permissions. To see each user capabilities of the system, go to the relevant paragraph.
+Student
+Teacher
+Checker
+Manager
 
 ## Contact information
 Found a bug? Want to suggest a new feature? Awesome!
