@@ -13,16 +13,25 @@ Each user have their own permissions, to see each user capabilities of the syste
 [Student](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/user-manualr#Student)  
 [Teacher](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/user-manual#Teacher)  
 [Checker](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/user-manual#Checker)  
-[Manager](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/user-manual#Manager)  
-
-
+[Manager](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/user-manual#Manager)
 ### Student
-Student how wants to participate in the competition need to sign in to the system and after it can login by user name and password.  
+Student how wants to participate in the competition need to sign in to the system and then can login by user name and password.  
 The student user supports:  
-* uploading a new project  
-* update personal details or project information  
-* view his status in the competition  
-* get massages and notifications from the management
+* Uploading a new project  
+* Update personal details or project information  
+* View his status in the competition  
+* Get massages and notifications from the management
+### Teacher
+Teacher how has a student that signed to the competition, needs to open an account and then can follow the student's competition progress.  The teacher user supports:  
+* Updates his personal or student information
+* View his students status and progress in the competition
+* Get massages and notifications from the management
+### Checker
+The checker registration is by the manager that will provide an user name and password.  The Checker user supports:  
+* View students projects
+* Upload a review for each project
+* Get massages and notifications from the management
+### Manager
 
 ## Contact information
 Found a bug? Want to suggest a new feature? Awesome!
