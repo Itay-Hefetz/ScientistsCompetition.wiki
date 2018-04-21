@@ -7,12 +7,12 @@ You can visit our [Repository](https://github.com/Itay-Hefetz/ScientistsCompetit
 
 ## Project Structure
 
-In our repository go to RegistrationWebApp folder inside you will find:
+In our repository, go to RegistrationWebApp folder, inside you will find:
 
 * Each user form and design page.
 * Configuration files.
-* js folder with JavaScript relevant code inside.
-* css folder with design files for all the project.
+* JS folder with JavaScript relevant code inside.
+* CSS folder with design files for all the project.
 
 ## How to compile and run the project
 1. Install angular in your computer if not, [install](https://angular.io/) it
