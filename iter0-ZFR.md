@@ -76,25 +76,28 @@ iteration we will change roles.
 
 ### Total Estimation
 Each iteration estimation is set in each [milestone](https://github.com/Itay-Hefetz/ScientistsCompetition/milestones)
+
 ## Prototype
-   We updated the [prototype](https://proto-d8703.firebaseapp.com/#/screens/d12245cc-1680-458d-89dd-4f0d7fb22724) according to clients feedback. For now it includes all systems screen excluding only the specific screens of management page 
+   We updated the [prototype](https://proto-d8703.firebaseapp.com/#/screens/d12245cc-1680-458d-89dd-4f0d7fb22724) according to clients feedback. For now it includes all systems screen excluding only the specific screens of management page
+ 
 ## Documentation
    * [Main task board](https://github.com/Itay-Hefetz/ScientistsCompetition/projects/4)
    * [Issues](https://github.com/Itay-Hefetz/ScientistsCompetition/issues)
    * [User manual](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/User-Manual)
    * [SRS](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SRS)
 
-### Meeting Summaries
+## Meeting Summaries
 Each meeting summary and reviews can be found in the respective iteration documentation page on the wiki starting from the first iteration.
 
-### Retrospective
+## Retrospective
 Retrospective information will be relevant from the first iteration forward
+
 ## Process, Methods & Tools
 * Visual Studio Code
 * Firebase Database
 * angular
 
-### [Next Iteration Planning](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter1-MVP)
+## [Next Iteration Planning](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter1-MVP)
 In the next iteration, the following functionality will be finished:
 ### Iteration 1 - Student/Teacher registration & Login:
    * US1, US3: Student/Teacher registration page - **allow Student/Teacher to register**.          
