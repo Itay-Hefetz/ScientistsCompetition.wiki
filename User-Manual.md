@@ -1,7 +1,5 @@
 ## General information
 
-## Installation instructions
-
 ## How to use the product
 
 ## Contact information
