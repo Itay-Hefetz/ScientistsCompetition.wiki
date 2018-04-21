@@ -6,10 +6,10 @@ With this software, the competition participants and management will be able to 
 
 ## How to use the product
 Each user have their own permissions. To see each user capabilities of the system, go to the relevant paragraph.  
-Student  
-Teacher  
-Checker  
-Manager  
+[Student](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/user-manualr#Student)
+[Teacher](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/user-manual#Teacher)  
+[Checker](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/user-manual#Checker)  
+[Manager](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/user-manual#Manager)  
 
 ### Login
 Log in required to have a valid user in the system.   
