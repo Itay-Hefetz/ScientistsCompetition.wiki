@@ -9,7 +9,7 @@
    * [Create Login web page and verify registered users](https://github.com/Itay-Hefetz/ScientistsCompetition/issues/8)
       * Validation through Firebase (US1-US6)
 
-Remark: You can view our US(User stories) in our SRS document
+**Remark: You can view our US(User stories) in our SRS document**
      
 
 
