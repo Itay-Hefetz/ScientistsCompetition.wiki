@@ -63,10 +63,9 @@ Before iteration:
 After Iteration:
 ![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/after-Iter1.jpg?raw=true)
 
-## Diagrams
-## Code review
-
 ## Documentation
+### Diagrams
+### Code review
 ### Meeting Summaries
 In this iteration we managed the connection with the customer through phone and e-mail.
 From our talks we understood that till now he is very satisfied from the work that we have done.
