@@ -2,13 +2,21 @@
 
 ## Table of content
 * [Iteration Goals](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter1-MVP#iteration-goals)
-* [Iteration Goals](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter1-MVP#iteration-goals)
-* [Iteration Goals](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter1-MVP#iteration-goals)
-
-* [Iteration Goals](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter1-MVP#iteration-goals)
+* [Team Roles](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter1-MVP#team-roles)
+* [Task Management](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter1-MVP#task-management)
+* [Total Estimation](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter1-MVP#total-estimation)
+* [Screen Shots](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter1-MVP#screen-shots)
+* [Diagrams](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter1-MVP#diagrams)
+* [Code review](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter1-MVP#code-review)
+* [Meeting Summaries](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter1-MVP#meeting-summaries)
+* [Documentation](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter1-MVP#documentation)
+* [Process, Methods & Tools](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter1-MVP#process-methods--tools)
+* [Retrospective](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter1-MVP#retrospective)
+* [Client Feedback](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter1-MVP#client-feedback)
+* [Deployment](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter1-MVP#deployment)
+* [Next Iteration Planning](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter1-MVP#next-iteration-planning)
 
 ## Iteration Goals
-
 **In this iteration we are planning to allow student/teacher registration and login verification**
    * [Create user registration web page](https://github.com/Itay-Hefetz/ScientistsCompetition/issues/6)
       * Allow student registration to the system (US1)
