@@ -65,12 +65,13 @@ After Iteration:
 
 ## Diagrams
 ## Code review
-## Meeting Summaries
+
+## Documentation
+### Meeting Summaries
 In this iteration we managed the connection with the customer through phone and e-mail.
 From our talks we understood that till now he is very satisfied from the work that we have done.
 We asked him to make a meeting in order to understand his requirements for the management tools (not held in this iteration).
 At the last day of this iteration we will notify the customer with a link to the current deployment of our product in this iteration.
-## Documentation
 ## Retrospective
 screenshot,
 velocity
