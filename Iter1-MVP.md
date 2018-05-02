@@ -55,7 +55,7 @@ The current tasks, and their matching iterations and priority can be found in th
 The main project Kanban board can be found [here](https://github.com/Itay-Hefetz/ScientistsCompetition/projects/4)
 
 ### Total Estimation
-Each iteration estimation is set in each milestone
+Each iteration estimation is set in each [milestone](https://github.com/Itay-Hefetz/ScientistsCompetition/milestones)
 
 ### Screen Shots
 Before iteration:
@@ -78,4 +78,3 @@ velocity
 ## Deployment
 ## Next Iteration Planning
      
-
