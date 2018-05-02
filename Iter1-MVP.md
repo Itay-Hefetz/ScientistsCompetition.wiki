@@ -16,7 +16,8 @@
 * [Deployment](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter1-MVP#deployment)
 * [Next Iteration Planning](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter1-MVP#next-iteration-planning)
 
-## Iteration Goals
+## Goals
+### Main Goals
 **In this iteration we are planning to allow student/teacher registration and login verification**
    * [Create user registration web page](https://github.com/Itay-Hefetz/ScientistsCompetition/issues/6)
       * Allow student registration to the system (US1)
@@ -26,6 +27,10 @@
       * Store Teachers registration data in database (US4)
    * [Create Login web page and allow authentication through Firebase server](https://github.com/Itay-Hefetz/ScientistsCompetition/issues/8)
       * Validation through Firebase (US1-US6)
+### Sub goals
+* Learn how to code in angular using the Visual Studio Code IDE
+* Prepare the working repository through Git and Github and create synced folders on each of developers computers
+* Learn how to integrate and work with Firebase Database
 
 **Remark: You can view our US(User stories) in our SRS document**
 ## Team Roles
