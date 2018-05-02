@@ -34,6 +34,20 @@
 
 **Remark: You can view our US(User stories) in our SRS document**
 ## Team Roles
+In this iteration we divided the work in the following order:
+
+**Adi Halali** - Responsible for the design of the web pages that were included in this iteration. 
+Tools that were used through the development process: HTML tags, CSS and BootStrap.
+   
+**Moran Zargari** - Responsible for authentication development that includes secure login to the website using the Firabase authentication tools. 
+
+**Itay Hefetz** - Responsible for the registration form validation process including validation logic and error messages that correspond the specific input error.
+
+**Alex Levenzon** - Responsible for website connection to Firebase DB - Allowing to store/read registered users information in/from the database
+
+**Igor Kholodenko** - Responsible for webpage routing and writing the iteration wiki page.   
+
+
 ## Task Management
 ## Total Estimation
 ## Screen Shots
