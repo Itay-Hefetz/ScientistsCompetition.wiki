@@ -49,8 +49,15 @@ Tools that were used through the development process: HTML tags, CSS and BootStr
 
 
 ## Task Management
-## Total Estimation
-## Screen Shots
+### Issues and boards
+The current tasks, and their matching iterations and priority can be found in the issues page
+
+The main project Kanban board can be found here
+
+### Total Estimation
+Each iteration estimation is set in each milestone
+
+### Screen Shots
 Before iteration:
 ![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/before-Iter1.jpg?raw=true)
 After Iteration:
@@ -64,7 +71,6 @@ From our talks we understood that till now he is very satisfied from the work th
 We asked him to make a meeting in order to understand his requirements for the management tools (not held in this iteration).
 At the last day of this iteration we will notify the customer with a link to the current deployment of our product in this iteration.
 ## Documentation
-## Process, Methods & Tools
 ## Retrospective
 screenshot,
 velocity
@@ -72,6 +78,5 @@ velocity
 ## Deployment
 ## Next Iteration Planning
      
-
 
 
