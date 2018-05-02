@@ -37,9 +37,9 @@
 ## Task Management
 ## Total Estimation
 ## Screen Shots
-before iteration:
+Before iteration:
 ![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/before-Iter1.jpg?raw=true)
-after Iteration:
+After Iteration:
 ![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/after-Iter1.jpg?raw=true)
 
 ## Diagrams
