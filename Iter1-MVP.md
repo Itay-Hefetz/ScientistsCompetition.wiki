@@ -1,5 +1,8 @@
 ## Iteration 1 - Minimum viable product
 
+## Table of content
+## Iteration Goals
+
 **In this iteration we are planning to allow student/teacher registration and login verification**
    * [Create user registration web page](https://github.com/Itay-Hefetz/ScientistsCompetition/issues/6)
       * Allow student registration to the system (US1)
@@ -11,6 +14,21 @@
       * Validation through Firebase (US1-US6)
 
 **Remark: You can view our US(User stories) in our SRS document**
+## Team Roles
+## Task Management
+## Total Estimation
+## Screen Shots
+## Diagrams
+## Code review
+## Meeting Summaries
+## Documentation
+## Process, Methods & Tools
+## Retrospective
+screenshot,
+velocity
+## Client Feedback
+## Deployment
+## Next Iteration Planning
      
 
 
