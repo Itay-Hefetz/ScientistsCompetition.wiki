@@ -1,6 +1,12 @@
 ## Iteration 1 - Minimum viable product
 
 ## Table of content
+* [Iteration Goals](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter1-MVP#iteration-goals)
+* [Iteration Goals](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter1-MVP#iteration-goals)
+* [Iteration Goals](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter1-MVP#iteration-goals)
+
+* [Iteration Goals](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter1-MVP#iteration-goals)
+
 ## Iteration Goals
 
 **In this iteration we are planning to allow student/teacher registration and login verification**
