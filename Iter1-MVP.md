@@ -72,7 +72,10 @@ From our talks we understood that till now he is very satisfied from the work th
 We asked him to make a meeting in order to understand his requirements for the management tools (not held in this iteration).
 At the last day of this iteration we will notify the customer with a link to the current deployment of our product in this iteration.
 ## Retrospective
-screenshot,
+### Web-app screen shots with the available and functional web-pages
+![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/loginScreen.JPG?raw=true)
+![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/RegistrationScreen.JPG?raw=true)
+![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/PasswordReset.JPG?raw=true)
 velocity
 ## Client Feedback
 ## Deployment
