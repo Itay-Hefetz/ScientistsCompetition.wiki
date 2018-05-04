@@ -65,7 +65,7 @@ After Iteration:
 ## Documentation
 ### Diagrams
 ### Code review
-Code review is shared across team members both verbally and through group e-mail. Also, all of our team members are responsible to document their written code after each commit that they made.
+Code review is shared across team members both verbally and through group e-mail. Also, all of our team members are responsible to document their written code after each commit that they made. Product files are divided into corresponding folders , each folder contains different feature or product service - with its corresponding files.
 ### Meeting Summaries
 In this iteration we managed the connection with the customer through phone and e-mail.
 From our talks we understood that till now he is very satisfied from the work that we have done.
