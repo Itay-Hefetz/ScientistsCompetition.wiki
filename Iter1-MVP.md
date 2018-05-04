@@ -10,7 +10,6 @@
 * [Code review](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter1-MVP#code-review)
 * [Meeting Summaries](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter1-MVP#meeting-summaries)
 * [Documentation](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter1-MVP#documentation)
-* [Process, Methods & Tools](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter1-MVP#process-methods--tools)
 * [Retrospective](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter1-MVP#retrospective)
 * [Client Feedback](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter1-MVP#client-feedback)
 * [Deployment](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter1-MVP#deployment)
