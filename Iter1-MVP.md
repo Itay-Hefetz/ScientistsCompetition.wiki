@@ -81,7 +81,7 @@ The project progress is well beyond initial planning and the tasks were finished
 velocity
 ## Client Feedback
 ## Deployment
-Our current alpha deployment is up and running at [this link](https://scientistscompetitionv1.firebaseapp.com/registrationForm)
+Our current alpha deployment is up and running at [this link](https://scientistscompetitionv1.firebaseapp.com/loginScreen)
 
 Currently this version supports full user registration, login and password reset option.
 At the home page (after login) there is an inner test tool that will be relevant in the next iteration
