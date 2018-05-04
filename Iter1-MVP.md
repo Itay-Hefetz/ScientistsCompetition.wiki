@@ -75,13 +75,13 @@ At the last day of this iteration we will notify the customer with a link to the
 ## Retrospective
 The project progress is well beyond initial planning and the tasks were finished within the given timeframe, so in retrospective there are no comments to be made. Everything worked just fine for us and we managed to complete all of our tasks on the best side that we could for this iteration.
 
-### Strengths in this iteration:
+### Strengths in this iteration
 Working as a team, most of the time together, proved itself really well in all aspects and saved us a lot of time not deal with issues that related to under knowledge. If somebody got stuck - one of our team members gave him an extra hand  
 
-### Inertia weaknesses:
+### Inertia weaknesses
 Learning the development language and understanding the Database fundamentals took us some time - that could be saved if we were able to develop in an environment that we are already familiar with. 
 
-### Lessons from the lecture or practice:
+### Lessons from the lecture or practice
 The materials of the lecture and the practice were useful: From practice we took the firebase connection fundamentals and from the lecture - the idea of GIT source control.
 
 ### Web-app screen shots with the available and functional web-pages
