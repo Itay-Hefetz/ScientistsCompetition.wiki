@@ -1,6 +1,6 @@
 ## Iteration 1 - Minimum viable product
 
-## Table of content
+## Table of contents
 * [Iteration Goals](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter1-MVP#iteration-goals)
 * [Team Roles](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter1-MVP#team-roles)
 * [Task Management](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter1-MVP#task-management)
