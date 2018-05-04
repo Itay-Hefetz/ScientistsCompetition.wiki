@@ -81,6 +81,7 @@ The project progress is well beyond initial planning and the tasks were finished
 velocity
 ## Client Feedback
 ## Deployment
+We've contacted the client and sent him a link to the current deployment of the application. We are currently waiting for his written feedback and we will add it here as soon as we will get it.
 Our current alpha deployment is up and running at [this link](https://scientistscompetitionv1.firebaseapp.com/loginScreen)
 
 Currently this version supports full user registration, login and password reset option.
