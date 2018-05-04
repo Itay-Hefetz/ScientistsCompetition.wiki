@@ -54,8 +54,7 @@ The current tasks, and their matching iterations and priority can be found in th
 The main project Kanban board can be found [here](https://github.com/Itay-Hefetz/ScientistsCompetition/projects/4)
 
 ### Total Estimation
-Each iteration estimation is set in each [milestone](https://github.com/Itay-Hefetz/ScientistsCompetition/milestones)
-
+In this iteration our time estimations were correct and we managed to complete all of our tasks on time and even before time. Most of the time for learning the development environment.
 ### Screen Shots
 Before iteration:
 ![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/before-Iter1.jpg?raw=true)
