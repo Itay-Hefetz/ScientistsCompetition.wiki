@@ -1,4 +1,3 @@
-## Iteration 2 - Student/Teacher home page & project upload page:
 
 **In this iteration we are planning to create student and teacher home pages, creating project upload page, and secure all pages so that only registered users (according to their permissions) can view the pages**
 
