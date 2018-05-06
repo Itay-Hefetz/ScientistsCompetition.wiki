@@ -95,5 +95,5 @@ Our current alpha deployment is up and running at [this link](https://scientists
 Currently this version supports full user registration, login and password reset option.
 At the home page (after login) there is an inner test tool that will be relevant in the next iteration
 ## Next Iteration Planning
-The second iteration planning can be found [here](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter2)
+The second iteration planning can be found [here](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter2---Home-pages-&-project-upload-page)
      
