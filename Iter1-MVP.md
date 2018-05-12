@@ -66,6 +66,13 @@ After Iteration:
 Relevant diagrams to all development iterations can be found at the [SDS document](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#uml-modeling)
 ### Code review
 Code review is shared across team members both verbally and through group e-mail. Also, all of our team members are responsible to document their written code after each commit that they made. Product files are divided into corresponding folders , each folder contains different feature or product service - with its corresponding files.
+### Code tests
+During all of the development process in this iteration, each function and feature that was written and added to the code has passed all the relevant checks that are relevant for its functionality, including:
+* Input tests - Validate form validation tests
+* Output tests - Messages popup when they should and displaying the relevant informantion
+* DB function tests - write, read and update data from firebase. We checked that all the DB functions are working well
+
+Tests were made by our team members - each test was held by a team member that didn't write the checked code - in order to check as much as more failure cases.
 ### Meeting Summaries
 In this iteration we managed the connection with the customer through phone and e-mail.
 From our talks we understood that till now he is very satisfied from the work that we have done.
