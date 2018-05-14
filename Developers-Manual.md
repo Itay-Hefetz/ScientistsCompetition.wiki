@@ -18,6 +18,7 @@ In our repository, go to RegistrationWebApp folder, inside you will find:
 1. Install angular in your computer if not, [install](https://angular.io/) it
 2. Download all codes from the projects repository in github.
 3. run wanted platform as you wish to run the code, we are suggesting via [Visual Studio Code](https://code.visualstudio.com/)
+npm install ngx-cookie-service --save
 
 ## Technical Support and Bugs
 For any issues and technical support, you can contact us with the contact information on the next page: [Team page](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Team-Page)
