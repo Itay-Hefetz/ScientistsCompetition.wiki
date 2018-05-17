@@ -1,4 +1,22 @@
+## Iteration 2 - Home pages & project upload page
 
+## Table of contents
+* [Iteration Goals]()
+* [Team Roles]()
+* [Task Management]()
+* [Total Estimation]()
+* [Screen Shots]()
+* [Diagrams]()
+* [Code review]()
+* [Meeting Summaries]()
+* [Documentation]()
+* [Retrospective]()
+* [Client Feedback]()
+* [Deployment]()
+* [Next Iteration Planning]()
+
+## Goals
+### Main Goals
 **In this iteration we are planning to create student and teacher home pages, creating project upload page, and secure all pages so that only registered users (according to their permissions) can view the pages**
 
 * [creating student/teacher home page](https://github.com/Itay-Hefetz/ScientistsCompetition/issues/9)
@@ -12,6 +30,59 @@
 * [Security](https://github.com/Itay-Hefetz/ScientistsCompetition/issues/29)
   * Protect pages, so only allowed users can observe pages.
 
-***
-
+### Sub goals
+* 
 **Remark: You can view our US(User stories) in our SRS document**
+
+## Team Roles
+In this iteration we divided the work in the following order:
+
+**Adi Halali** - 
+   
+**Moran Zargari** - 
+
+**Itay Hefetz** - 
+
+**Alex Levenzon** - 
+
+**Igor Kholodenko** -   
+
+
+## Task Management
+### Issues and boards
+The current tasks, and their matching iterations and priority can be found in the [issues page](https://github.com/Itay-Hefetz/ScientistsCompetition/issues)
+
+The main project Kanban board can be found [here](https://github.com/Itay-Hefetz/ScientistsCompetition/projects/4)
+
+### Total Estimation
+In this iteration our time estimations were correct and we managed to complete all of our tasks on time and even before time. Most of the time for learning the development environment.
+### Screen Shots
+Before iteration:
+After Iteration:
+
+## Documentation
+### Diagrams
+Relevant diagrams to all development iterations can be found at the [SDS document](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#uml-modeling)
+### Code review
+
+### Code tests
+
+### Meeting Summaries
+
+## Retrospective
+
+
+### Strengths in this iteration
+
+
+### Inertia weaknesses
+
+
+### Lessons from the lecture or practice
+
+
+### Web-app screen shots with the available and functional web-pages
+
+## Client Feedback
+
+## Deployment
