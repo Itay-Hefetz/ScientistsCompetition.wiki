@@ -6,7 +6,6 @@
   * Allow checker to add project feedback (US16 ).
 * [connecting Checker to projects](https://github.com/Itay-Hefetz/ScientistsCompetition/issues/14)
   * Connecting Checker to projects (US11 ).
-https://github.com/Itay-Hefetz/ScientistsCompetition/issues/14
 * [creating Manager home page](https://github.com/Itay-Hefetz/ScientistsCompetition/issues/12)
   * Allow manager to login into the system (US6).
   * Allow manager to create new users (US8).
