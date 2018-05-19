@@ -58,6 +58,8 @@ The main project Kanban board can be found [here](https://github.com/Itay-Hefetz
 In this iteration our time estimations were correct and we managed to complete all of our tasks on time and even before time. Most of the time for learning the development environment.
 ### Screen Shots
 Before iteration:
+![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/before-iter2.JPG?raw=true)
+
 After Iteration:
 
 ## Documentation
