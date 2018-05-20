@@ -37,15 +37,15 @@
 ## Team Roles
 In this iteration we divided the work in the following order:
 
-**Adi Halali** - 
+**Adi Halali** - Responsible for the graphical design of the nav bar, users home-page, contact-us page and messages page.
    
-**Moran Zargari** - 
+**Moran Zargari** - Responsible for the graphical design of the project-upload page and for the development of the user messages system. Also responsible for security
 
-**Itay Hefetz** - 
+**Itay Hefetz** - Responsible for all user input data collection and validation and logic of the pages that were developed in this iteration. Also responsible for making the connection between teacher/student and user/project.
 
-**Alex Levenzon** - 
+**Alex Levenzon** - Responsible for all database back-end operations that were needed in order to store/read data from the database tables. features includes uploading files, downloading files, storing information in database tables and receiving it back to the user.
 
-**Igor Kholodenko** -   
+**Igor Kholodenko** - Responsible for QA manual testing and for writing this document.
 
 
 ## Task Management
@@ -96,6 +96,7 @@ Error:
 ![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/testFiles/%D7%A4%D7%A8%D7%98%D7%99_%D7%91%D7%93%D7%99%D7%A7%D7%94.png)
 
 ### Meeting Summaries
+The customer was updates twice during the iteration about the current development status of the project. His feedback was positive and we will held a meeting on next Wednesday to discuss some topics that we need to get close on and to review the work we did until now.
 
 ## Retrospective
 
@@ -112,8 +113,23 @@ Error:
 ### Web-app screen shots with the available and functional web-pages
 
 ## Client Feedback
+Client will give his full feedback for this iteration at the meeting that we will held on this Wednesday.
 
 ## Deployment
+Our current alpha deployment is up and running at [this link](https://scientistscompetitionv1.firebaseapp.com/loginScreen).
+
+Currently this version supports functional features:
+* Full user registration
+* Login/Logout and password reset option
+* Home page with navigation through all available application pages
+* Change registration details
+* Upload project including user file (This is still under development for full features).
+* View and update project details (This is still under development for full features).
+
+The application has this under development screens
+
+* Contact us
+* Messages
 
 ## Next Iteration Planning
 The third iteration planning can be found [here](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter3--Checker-&-Manager-home-pages)
