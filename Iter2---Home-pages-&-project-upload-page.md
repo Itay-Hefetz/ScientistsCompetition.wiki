@@ -17,7 +17,7 @@
 
 ## Goals
 ### Main Goals
-**In this iteration we are planning to create student and teacher home pages and project upload/view page, and secure all pages so that only registered users (according to their permissions) can view those pages**
+**In this iteration we are planning to create student and teacher home pages, creating project upload page, and secure all pages so that only registered users (according to their permissions) can view the pages**
 
 * [creating student/teacher home page](https://github.com/Itay-Hefetz/ScientistsCompetition/issues/9)
   * Allow teacher to add a recommendation (US15).
@@ -30,25 +30,22 @@
 * [Security](https://github.com/Itay-Hefetz/ScientistsCompetition/issues/29)
   * Protect pages, so only allowed users can observe pages.
 
+### Sub goals
 * 
 **Remark: You can view our US(User stories) in our SRS document**
 
 ## Team Roles
 In this iteration we divided the work in the following order:
 
-**Adi Halali** - Responsible for the graphical design of the nav bar, users home-page, contact-us page and messages page. 
+**Adi Halali** - 
    
-**Moran Zargari** - Responsible for the graphical design of the project-upload page and for the development of the user 
-                    messages system.
+**Moran Zargari** - 
 
-**Itay Hefetz** - Responsible for all user input data collection and validation and logic of the pages that were developed 
-                  in this iteration. Also responsible for making the connection between teacher/user and user/project
+**Itay Hefetz** - 
 
-**Alex Levenzon** - Responsible for all database back-end operations that were needed in order to store/read data from the 
-                    database tables. features includes uploading files, downloading files, storing information in database 
-                    tables and receiving it back to the user. 
+**Alex Levenzon** - 
 
-**Igor Kholodenko** - Responsible for QA manual testing and for writing this document. 
+**Igor Kholodenko** -   
 
 
 ## Task Management
@@ -71,10 +68,32 @@ Relevant diagrams to all development iterations can be found at the [SDS documen
 ### Code review
 
 ### Code tests
+1) Update Personal Data:
+   In this option the user can change is name and surename must be in Hebrew, phone number must be correct and Gender.
+
+
+before: ![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/testFiles/%D7%A2%D7%93%D7%9B%D7%95%D7%9F_%D7%A4%D7%A8%D7%98%D7%99%D7%9D_%D7%9C%D7%A4%D7%A0%D7%99.png)
+
+After: 
+![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/testFiles/%D7%A2%D7%93%D7%9B%D7%95%D7%9F_%D7%A4%D7%A8%D7%98%D7%99%D7%9D_%D7%90%D7%97%D7%A8%D7%99.png)
+
+Error: 
+![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/testFiles/%D7%A2%D7%93%D7%9B%D7%95%D7%9F_%D7%A4%D7%A8%D7%98%D7%99%D7%9D_%D7%98%D7%A2%D7%95%D7%99%D7%95%D7%AA%20%D7%91%D7%9E%D7%99%D7%9C%D7%95%D7%99.png)
+
+2) Upload New Project:
+   Here you can register new project for the contest, the description of the project and upload file.
+
+  First stage- filling the project details-
+![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/testFiles/%D7%91%D7%93%D7%99%D7%A7%D7%94_1.png)
+![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/testFiles/%D7%91%D7%93%D7%99%D7%A7%D7%94%202.png)
+![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/testFiles/%D7%91%D7%93%D7%99%D7%A7%D7%943.png)
+
+3) View Uploaded project:
+   Here you can see the detailes of the project that was submited to the contest.
+
+![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/testFiles/%D7%A4%D7%A8%D7%98%D7%99_%D7%91%D7%93%D7%99%D7%A7%D7%94.png)
 
 ### Meeting Summaries
-The customer was updates twice during the iteration about the current development status of the project.
-His feedback was positive and we will held a meeting on next Wednesday to discuss some topics that we need to get close on and to review the work we did until now. 
 
 ## Retrospective
 
@@ -89,27 +108,10 @@ His feedback was positive and we will held a meeting on next Wednesday to discus
 
 
 ### Web-app screen shots with the available and functional web-pages
-![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/iter2b.JPG?raw=true)
-![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/iter2.JPG?raw=true)
-![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/iter2c.JPG?raw=true)
-![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/iter2a.JPG?raw=true)
+
 ## Client Feedback
-Client will give his full feedback for this iteration at the meeting that we will held on this Wednesday. 
 
 ## Deployment
-Our current alpha deployment is up and running at [this link](https://scientistscompetitionv1.firebaseapp.com/loginScreen)
-
-Currently this version supports functional features:
-* Full user registration 
-* Login/Logout and password reset option
-* Home page with navigation through all available application pages 
-* Change registration details
-* Upload project including user file (This is still under development for full features)
-* View and update project details (This is still under development for full features)
-
-The application has this under development screens
-* Contact us
-* Messages
 
 ## Next Iteration Planning
 The third iteration planning can be found [here](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter3--Checker-&-Manager-home-pages)
