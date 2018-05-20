@@ -61,6 +61,8 @@ Before iteration:
 ![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/before-iter2.JPG?raw=true)
 
 After Iteration:
+![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/after-iter2.JPG?raw=true
+)
 
 ## Documentation
 ### Diagrams
