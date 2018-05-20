@@ -94,6 +94,7 @@ His feedback was positive and we will held a meeting on next Wednesday to discus
 ![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/iter2c.JPG?raw=true)
 ![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/iter2a.JPG?raw=true)
 ## Client Feedback
+Client will give his full feedback for this iteration at the meeting that we will held on this Wednesday. 
 
 ## Deployment
 
