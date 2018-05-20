@@ -30,22 +30,25 @@
 * [Security](https://github.com/Itay-Hefetz/ScientistsCompetition/issues/29)
   * Protect pages, so only allowed users can observe pages.
 
-### Sub goals
 * 
 **Remark: You can view our US(User stories) in our SRS document**
 
 ## Team Roles
 In this iteration we divided the work in the following order:
 
-**Adi Halali** - 
+**Adi Halali** - Responsible for the graphical design of the nav bar, users home-page, contact-us page and messages page. 
    
-**Moran Zargari** - 
+**Moran Zargari** - Responsible for the graphical design of the project-upload page and for the development of the user 
+                    messages system.
 
-**Itay Hefetz** - 
+**Itay Hefetz** - Responsible for all user input data collection and validation and logic of the pages that were developed 
+                  in this iteration. Also responsible for making the connection between teacher/user and user/project
 
-**Alex Levenzon** - 
+**Alex Levenzon** - Responsible for all database back-end operations that were needed in order to store/read data from the 
+                    database tables. features includes uploading files, downloading files, storing information in database 
+                    tables and receiving it back to the user. 
 
-**Igor Kholodenko** -   
+**Igor Kholodenko** - Responsible for QA manual testing and for writing this document. 
 
 
 ## Task Management
