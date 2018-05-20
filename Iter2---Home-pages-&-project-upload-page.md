@@ -17,7 +17,7 @@
 
 ## Goals
 ### Main Goals
-**In this iteration we are planning to create student and teacher home pages, creating project upload page, and secure all pages so that only registered users (according to their permissions) can view the pages**
+**In this iteration we are planning to create student and teacher home pages and project upload/view page, and secure all pages so that only registered users (according to their permissions) can view those pages**
 
 * [creating student/teacher home page](https://github.com/Itay-Hefetz/ScientistsCompetition/issues/9)
   * Allow teacher to add a recommendation (US15).
@@ -73,6 +73,8 @@ Relevant diagrams to all development iterations can be found at the [SDS documen
 ### Code tests
 
 ### Meeting Summaries
+The customer was updates twice during the iteration about the current development status of the project.
+His feedback was positive and we will held a meeting on next Wednesday to discuss some topics that we need to get close on and to review the work we did until now. 
 
 ## Retrospective
 
