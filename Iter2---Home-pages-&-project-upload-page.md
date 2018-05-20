@@ -84,7 +84,10 @@ Relevant diagrams to all development iterations can be found at the [SDS documen
 
 
 ### Web-app screen shots with the available and functional web-pages
-
+![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/iter2b.JPG?raw=true)
+![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/iter2.JPG?raw=true)
+![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/iter2c.JPG?raw=true)
+![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/iter2a.JPG?raw=true)
 ## Client Feedback
 
 ## Deployment
