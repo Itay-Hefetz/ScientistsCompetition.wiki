@@ -97,6 +97,19 @@ His feedback was positive and we will held a meeting on next Wednesday to discus
 Client will give his full feedback for this iteration at the meeting that we will held on this Wednesday. 
 
 ## Deployment
+Our current alpha deployment is up and running at [this link](https://scientistscompetitionv1.firebaseapp.com/loginScreen)
+
+Currently this version supports functional features:
+* Full user registration 
+* Login/Logout and password reset option
+* Home page with navigation through all available application pages 
+* Change registration details
+* Upload project including user file (This is still under development for full features)
+* View and update project details (This is still under development for full features)
+
+The application has this under development screens
+* Contact us
+* Messages
 
 ## Next Iteration Planning
 The third iteration planning can be found [here](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter3--Checker-&-Manager-home-pages)
