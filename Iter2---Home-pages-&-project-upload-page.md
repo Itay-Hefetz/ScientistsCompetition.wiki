@@ -16,7 +16,6 @@
 * [Next Iteration Planning](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter2---Home-pages-&-project-upload-page#next-iteration-planning)
 
 ## Goals
-### Main Goals
 **In this iteration we are planning to create student and teacher home pages, project upload page and secure all pages so that only registered users (according to their permissions) can view the pages**
 
 * [creating student/teacher home page](https://github.com/Itay-Hefetz/ScientistsCompetition/issues/9)
@@ -97,16 +96,16 @@ Error:
 The customer was updates twice during the iteration about the current development status of the project. His feedback was positive and we will held a meeting on next Wednesday to discuss some topics that we need to get close on and to review the work we did until now.
 
 ## Retrospective
-
+In this iteration the development process was a little bit more complicated for us and took significantly more time. We managed to finish almost all of our tasks with a delay of one day. Some small features in this iteration still have to be improved. Overall this iteration was really challenging but we think that we coped with the challenges on our best side. 
 
 ### Strengths in this iteration
-
+Working as a team, most of the time together, proved itself really well in all aspects and saved us a lot of time not deal with issues that related to under knowledge. If somebody got stuck - one of our team members gave him an extra hand.
+Also, coping with bugs and fixing then as a team was really useful to our development experience and to the progress of the project 
 
 ### Inertia weaknesses
-
-
+Dealing with asynchronous functions was the real issue in this iteration. It took us a lot of time and nerves to understand how to work with functions that doesn't depend on the PC computation time but on the internet transfer speed too. 
 ### Lessons from the lecture or practice
-
+Understanding how to work in the correct way with GIT and how to write small tests to check our application was really helpful for us in this iteration. 
 
 ### Web-app screen shots with the available and functional web-pages
 ![](https://github.com/Itay-Hefetz/ScientistsCompetition/raw/master/Documents/iter2c.JPG?raw=true)
