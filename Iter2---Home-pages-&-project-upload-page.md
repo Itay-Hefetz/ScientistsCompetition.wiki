@@ -109,7 +109,10 @@ The customer was updates twice during the iteration about the current developmen
 
 
 ### Web-app screen shots with the available and functional web-pages
-
+![](https://github.com/Itay-Hefetz/ScientistsCompetition/raw/master/Documents/iter2c.JPG?raw=true)
+![](https://github.com/Itay-Hefetz/ScientistsCompetition/raw/master/Documents/iter2b.JPG?raw=true)
+![](https://github.com/Itay-Hefetz/ScientistsCompetition/raw/master/Documents/iter2.JPG?raw=true)
+![](https://github.com/Itay-Hefetz/ScientistsCompetition/raw/master/Documents/iter2a.JPG?raw=true)
 ## Client Feedback
 Client will give his full feedback for this iteration at the meeting that we will held on this Wednesday.
 
