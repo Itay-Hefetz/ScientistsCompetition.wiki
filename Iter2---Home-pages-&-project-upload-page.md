@@ -53,7 +53,7 @@ The current tasks, and their matching iterations and priority can be found in th
 The main project Kanban board can be found [here](https://github.com/Itay-Hefetz/ScientistsCompetition/projects/4)
 
 ### Total Estimation
-In this iteration our time estimations were correct and we managed to complete all of our tasks on time. Most of the time took for learning the development environment and competing with a-sync functions that were new to us.
+In this iteration our time estimations were correct and we managed to complete almost all of our tasks on time. We have some more work to do in the teacher home-page screen and adding extra features to the project update page. Most of the time took for learning the development environment and competing with a-sync functions that were new to us.
 ### Screen Shots
 Before iteration:
 ![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/before-iter2.JPG?raw=true)
