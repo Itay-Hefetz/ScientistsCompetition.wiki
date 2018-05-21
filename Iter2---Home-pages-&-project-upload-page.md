@@ -65,6 +65,7 @@ After Iteration:
 ### Diagrams
 Relevant diagrams to all development iterations can be found at the [SDS document](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#uml-modeling)
 ### Code review
+Code review is shared across team members both verbally and through group e-mail. Also, all of our team members are responsible to document their written code after each commit that they made. Product files are divided into corresponding folders , each folder contains different feature or product service - with its corresponding files.
 
 ### Code tests
 1) Update Personal Data:
