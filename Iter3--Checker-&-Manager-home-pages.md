@@ -68,9 +68,8 @@ Code review is shared across team members both verbally and through group e-mail
 ### Code tests
 
 ### Meeting Summaries
-During this iteration we held a meeting with the customer. We presented to him our current deployment of the website and asked some questions about the features that we developed and will be developed, that were not so clear to us.
-The customer was really impressed from what we did so far. She gave us some comments about things that she wanted to change and also told us how the feature development should be like and what it should include.
-You can find the bullet point of the meeting summary here: [link]
+Almost all of our development process is held during our weekly 2-3 days meeting at our college. Working as a team is a great idea and has a lot of advantages. 
+During our development meetings we discuss our tasks, divide them, plan the work and of course - implementing the features of this iteration.
 ## Retrospective
 In this iteration the development process was complicated for us and took significantly more time that the second iteration. We managed to finish about 80% of our tasks with a delay of two days. Some features in this iteration still have to be improved and developed. 
 Overall this iteration was really challenging but we think that we coped with the challenges on our best side.
@@ -88,6 +87,7 @@ Worse to mention - during the iterations we learned how to use search engines re
 
 
 ## Client Feedback
+During this iteration we held a meeting with the customer. We presented to him our current deployment of the website and asked some questions about the features that we developed and will be developed, that were not so clear to us. The customer was really impressed from what we did so far. She gave us some comments about things that she wanted to change and also told us how the feature development should be like and what it should include. You can find the bullet point of the meeting summary here: [link]
 
 ## Deployment
 Our current alpha deployment is up and running at [this link](https://scientistscompetitionv1.firebaseapp.com/loginScreen).
