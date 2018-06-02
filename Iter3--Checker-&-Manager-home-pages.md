@@ -76,7 +76,8 @@ In this iteration the development process was complicated for us and took signif
 Overall this iteration was really challenging but we think that we coped with the challenges on our best side.
 
 ### Strengths in this iteration
-
+Working as a team, most of the time together, proved itself really well in all aspects and saved us a lot of time not deal with issues that related to under knowledge. If somebody got stuck - one of our team members gave him an extra hand. Also, coping with bugs and fixing then as a team was really useful to our development experience and to the progress of the project.
+Worse to mention - during the iterations we learned how to use search engines really well - now we can find answers to questions that we have much faster that before - because of the experience that we gained from this course
 ### Inertia weaknesses
 
 ### Web-app screen shots with the available and functional web-pages
