@@ -38,10 +38,15 @@
 In this iteration we have divided the work in the following order:
 
 **Adi Halali** - Responsible for the UI design of the new developed pages
-**Moran Zargari** -
-**Itay Hefetz** - 
-**Alex Levenzon** - 
-**Igor Kholodenko** - 
+**Moran Zargari** - Responsible for creating generic table list view that we will use at the projects view page from the
+                    side of the teacher/checker/manager
+**Itay Hefetz** -  Responsible for the improvement of project upload/update pages and users home pages. Although 
+                   responsible for the creation of basic checker/manager home pages and writing the wiki page.
+**Alex Levenzon** -  Responsible for the improvement of project upload/update pages and users home pages. Although 
+                     responsible for the creation of basic checker/manager home pages. Responsible for writing the wiki 
+                     iteration page
+**Igor Kholodenko** - Responsible for the development of clock feature that will block users from sending or changing 
+                      projects after a given period of time. Also made the QA tests
 
 
 ## Task Management
