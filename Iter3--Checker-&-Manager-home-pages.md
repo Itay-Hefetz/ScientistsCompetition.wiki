@@ -68,7 +68,9 @@ Code review is shared across team members both verbally and through group e-mail
 ### Code tests
 
 ### Meeting Summaries
-
+During this iteration we held a meeting with the customer. We presented to him our current deployment of the website and asked some questions about the features that we developed and will be developed, that were not so clear to us.
+The customer was really impressed from what we did so far. She gave us some comments about things that she wanted to change and also told us how the feature development should be like and what it should include.
+You can find the bullet point of the meeting summary here: [link]
 ## Retrospective
 
 ### Strengths in this iteration
