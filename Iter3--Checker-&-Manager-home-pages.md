@@ -72,6 +72,8 @@ During this iteration we held a meeting with the customer. We presented to him o
 The customer was really impressed from what we did so far. She gave us some comments about things that she wanted to change and also told us how the feature development should be like and what it should include.
 You can find the bullet point of the meeting summary here: [link]
 ## Retrospective
+In this iteration the development process was complicated for us and took significantly more time that the second iteration. We managed to finish about 80% of our tasks with a delay of two days. Some features in this iteration still have to be improved and developed. 
+Overall this iteration was really challenging but we think that we coped with the challenges on our best side.
 
 ### Strengths in this iteration
 
