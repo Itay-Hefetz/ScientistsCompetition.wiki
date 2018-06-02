@@ -129,8 +129,8 @@ Currently this version supports functional features:
 
 The application has this under development screens
 
-* Contact us
-* Messages
+* Checkers home page
+* Managers home page
 
 ## Next Iteration Planning
 The third iteration planning can be found [here](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter3--Checker-&-Manager-home-pages)
