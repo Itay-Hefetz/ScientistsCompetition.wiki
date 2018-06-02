@@ -77,7 +77,12 @@ Overall this iteration was really challenging but we think that we coped with th
 ### Strengths in this iteration
 Working as a team, most of the time together, proved itself really well in all aspects and saved us a lot of time not deal with issues that related to under knowledge. If somebody got stuck - one of our team members gave him an extra hand. Also, coping with bugs and fixing then as a team was really useful to our development experience and to the progress of the project.
 Worse to mention - during the iterations we learned how to use search engines really well - now we can find answers to questions that we have much faster that before - because of the experience that we gained from this course
+
 ### Inertia weaknesses
+Completing our tasks on time was the big issue in this iteration. Although the features were not so hard to develop - they are full of small features and parts that we had to develop and check that they all work together well.
+
+### Lessons from the lecture or practice
+Understanding how to work in the correct way with TDD and how to write small tests to check our application was really helpful for us in this iteration.
 
 ### Web-app screen shots with the available and functional web-pages
 ![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/iter3a.JPG?raw=true)
