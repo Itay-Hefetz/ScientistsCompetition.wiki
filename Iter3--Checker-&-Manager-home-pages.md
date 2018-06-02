@@ -76,6 +76,11 @@ Code review is shared across team members both verbally and through group e-mail
 ### Inertia weaknesses
 
 ### Web-app screen shots with the available and functional web-pages
+![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/iter3a.JPG?raw=true)
+![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/iter3b.JPG?raw=true)
+![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/iter3c.JPG?raw=true)
+![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/iter3d.JPG?raw=true)
+
 
 ## Client Feedback
 
