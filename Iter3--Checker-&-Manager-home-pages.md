@@ -37,8 +37,8 @@
 ## Team Roles
 In this iteration we have divided the work in the following order:
 
-**Adi Halali** - 
-**Moran Zargari** - 
+**Adi Halali** - Responsible for the UI design of the new developed pages
+**Moran Zargari** -
 **Itay Hefetz** - 
 **Alex Levenzon** - 
 **Igor Kholodenko** - 
