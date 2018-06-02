@@ -75,7 +75,16 @@ Relevant diagrams to all development iterations can be found at the [SDS documen
 Code review is shared across team members both verbally and through group e-mail. Also, all of our team members are responsible to document their written code after each commit that they made. Product files are divided into corresponding folders , each folder contains different feature or product service - with its corresponding files.
 
 ### Code tests
-
+login as checker
+![login as checker](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/testFiles/check3a.JPG?raw=true)
+Notice of a lack of details based on the status stored in Firebase
+![Notice of a lack of details based on the status stored in Firebase](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/testFiles/check3b.JPG?raw=true)
+Link a teacher to related student projects
+![Link a teacher to related student projects](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/testFiles/check3c.jpg?raw=true)
+Sending a message by admin
+![Sending a message by admin](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/testFiles/check3d.JPG?raw=true)
+Receiving the message on the student's message screen
+![Receiving the message on the student's message screen](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/testFiles/check3e.JPG?raw=true)
 ### Meeting Summaries
 Almost all of our development process is held during our weekly 2-3 days meeting at our college. Working as a team is a great idea and has a lot of advantages. 
 During our development meetings we discuss our tasks, divide them, plan the work and of course - implementing the features of this iteration.
