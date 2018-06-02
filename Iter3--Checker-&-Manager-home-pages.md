@@ -117,5 +117,9 @@ Currently this version supports functional features:
 * Upload recommendations through checkers home page
 * Make some basic management tasks through managers home page
 
+Pages that are still under development:
+*Checkers home page
+*Managers home page
+
 ## Next Iteration Planning
 The third iteration planning can be found [here](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter-4---Manager-tools)
