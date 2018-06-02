@@ -104,8 +104,9 @@ Currently this version supports functional features:
 * Change registration details
 * Upload project including user file (This is still under development for full features).
 * View and update project details (This is still under development for full features).
-
-The application has this under development screens
+* View and update projects in a list view for teacher
+* Upload recommendations through checkers home page
+* Make some basic management tasks through managers home page
 
 ## Next Iteration Planning
 The third iteration planning can be found [here](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iteration-4---Manager-tools)
