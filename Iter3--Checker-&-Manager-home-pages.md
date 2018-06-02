@@ -51,7 +51,7 @@ The current tasks, and their matching iterations and priority can be found in th
 The main project Kanban board can be found [here](https://github.com/Itay-Hefetz/ScientistsCompetition/projects/4)
 
 ### Total Estimation
-
+In this iteration our time estimations were not so correct and because of that we left some issues under development, especially the managers home page that we hope that we will finish in the upcoming days. . Most of the time took for learning the development environment and competing injecting dynamic html and js code through jquery in angular - that were new to us.
 ### Screen Shots
 Before iteration:
 ![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/after-iter2.JPG?raw=true)
