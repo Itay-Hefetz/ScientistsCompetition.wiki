@@ -54,8 +54,10 @@ The main project Kanban board can be found [here](https://github.com/Itay-Hefetz
 
 ### Screen Shots
 Before iteration:
+![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/after-iter2.JPG?raw=true)
 
 After Iteration:
+![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/after-iter3.JPG?raw=true)
 
 ## Documentation
 ### Diagrams
