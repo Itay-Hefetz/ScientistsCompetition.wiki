@@ -1,5 +1,22 @@
+## Iteration 3 - Checker & Manager home pages
 
-**In this iteration we are planning to create checker and manager home pages, creating manager tools, and secure all pages so that only registered users (according to their permissions) can view the pages**
+## Table of contents
+* [Iteration Goals](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter2---Home-pages-&-project-upload-page#goals)
+* [Team Roles](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter2---Home-pages-&-project-upload-page#team-roles)
+* [Task Management](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter2---Home-pages-&-project-upload-page#task-management)
+* [Total Estimation](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter2---Home-pages-&-project-upload-page#total-estimation)
+* [Screen Shots](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter2---Home-pages-&-project-upload-page#screen-shots)
+* [Diagrams](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter2---Home-pages-&-project-upload-page#diagrams)
+* [Code review](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter2---Home-pages-&-project-upload-page#code-review)
+* [Code tests](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter2---Home-pages-&-project-upload-page#code-tests)
+* [Meeting Summaries](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter2---Home-pages-&-project-upload-page#meeting-summaries)
+* [Retrospective](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter2---Home-pages-&-project-upload-page#retrospective)
+* [Client Feedback](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter2---Home-pages-&-project-upload-page#client-feedback)
+* [Deployment](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter2---Home-pages-&-project-upload-page#deployment)
+* [Next Iteration Planning](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter2---Home-pages-&-project-upload-page#next-iteration-planning)
+
+## Goals
+**In this iteration we are planning to create student and teacher home pages, project upload page and secure all pages so that only registered users (according to their permissions) can view the pages**
 
 * [creating Checker home page](https://github.com/Itay-Hefetz/ScientistsCompetition/issues/11)
   * Allow checker to login into the system (US5).
@@ -15,6 +32,63 @@
 * [Security](https://github.com/Itay-Hefetz/ScientistsCompetition/issues/29)
   * Protect pages, so only allowed users can observe pages.
 
-***
-
 **Remark: You can view our US(User stories) in our SRS document**
+
+## Team Roles
+In this iteration we have divided the work in the following order:
+
+**Adi Halali** - 
+**Moran Zargari** - 
+**Itay Hefetz** - 
+**Alex Levenzon** - 
+**Igor Kholodenko** - 
+
+
+## Task Management
+### Issues and boards
+The current tasks, and their matching iterations and priority can be found in the [issues page](https://github.com/Itay-Hefetz/ScientistsCompetition/issues)
+
+The main project Kanban board can be found [here](https://github.com/Itay-Hefetz/ScientistsCompetition/projects/4)
+
+### Total Estimation
+
+### Screen Shots
+Before iteration:
+
+After Iteration:
+
+## Documentation
+### Diagrams
+Relevant diagrams to all development iterations can be found at the [SDS document](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#uml-modeling)
+### Code review
+Code review is shared across team members both verbally and through group e-mail. Also, all of our team members are responsible to document their written code after each commit that they made. Product files are divided into corresponding folders , each folder contains different feature or product service - with its corresponding files.
+
+### Code tests
+
+### Meeting Summaries
+
+## Retrospective
+
+### Strengths in this iteration
+
+### Inertia weaknesses
+
+### Web-app screen shots with the available and functional web-pages
+
+## Client Feedback
+
+## Deployment
+Our current alpha deployment is up and running at [this link](https://scientistscompetitionv1.firebaseapp.com/loginScreen).
+
+Currently this version supports functional features:
+* Full user registration
+* Login/Logout and password reset option
+* Home page with navigation through all available application pages
+* Change registration details
+* Upload project including user file (This is still under development for full features).
+* View and update project details (This is still under development for full features).
+
+The application has this under development screens
+
+## Next Iteration Planning
+The third iteration planning can be found [here](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iteration-4---Manager-tools)
