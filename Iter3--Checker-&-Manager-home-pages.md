@@ -1,19 +1,19 @@
 ## Iteration 3 - Checker & Manager home pages
 
 ## Table of contents
-* [Iteration Goals](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter2---Home-pages-&-project-upload-page#goals)
-* [Team Roles](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter2---Home-pages-&-project-upload-page#team-roles)
-* [Task Management](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter2---Home-pages-&-project-upload-page#task-management)
-* [Total Estimation](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter2---Home-pages-&-project-upload-page#total-estimation)
-* [Screen Shots](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter2---Home-pages-&-project-upload-page#screen-shots)
-* [Diagrams](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter2---Home-pages-&-project-upload-page#diagrams)
-* [Code review](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter2---Home-pages-&-project-upload-page#code-review)
-* [Code tests](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter2---Home-pages-&-project-upload-page#code-tests)
-* [Meeting Summaries](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter2---Home-pages-&-project-upload-page#meeting-summaries)
-* [Retrospective](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter2---Home-pages-&-project-upload-page#retrospective)
-* [Client Feedback](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter2---Home-pages-&-project-upload-page#client-feedback)
-* [Deployment](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter2---Home-pages-&-project-upload-page#deployment)
-* [Next Iteration Planning](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter2---Home-pages-&-project-upload-page#next-iteration-planning)
+* [Iteration Goals](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter3--Checker-%26-Manager-home-pages#goals)
+* [Team Roles](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter3--Checker-%26-Manager-home-pages#team-roles)
+* [Task Management](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter3--Checker-%26-Manager-home-pages#task-management)
+* [Total Estimation](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter3--Checker-%26-Manager-home-pages#total-estimation)
+* [Screen Shots](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter3--Checker-%26-Manager-home-pages#screen-shots)
+* [Diagrams](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter3--Checker-%26-Manager-home-pages#diagrams)
+* [Code review](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter3--Checker-%26-Manager-home-pages#code-review)
+* [Code tests](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter3--Checker-%26-Manager-home-pages#code-tests)
+* [Meeting Summaries](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter3--Checker-%26-Manager-home-pages#meeting-summaries)
+* [Retrospective](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter3--Checker-%26-Manager-home-pages#retrospective)
+* [Client Feedback](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter3--Checker-%26-Manager-home-pages#client-feedback)
+* [Deployment](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter3--Checker-%26-Manager-home-pages#deployment)
+* [Next Iteration Planning](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter3--Checker-%26-Manager-home-pages#next-iteration-planning)
 
 ## Goals
 **In this iteration we are planning to create student and teacher home pages, project upload page and secure all pages so that only registered users (according to their permissions) can view the pages**
