@@ -21,6 +21,12 @@ some minor things that will be described below
 
 | # |      Issue      | |
 |---|-----------------| ---------- |
-| 1 | Client review of prototype |In Progress|
+| 1 | Client review of prototype |Done|
 | 2 | Adding SRS functional\non-functional requirements list | Done||
 | 3 | Create the Kanban board | Done|
+
+### Client review of prototype
+After this iteration we had a second meeting with the client.
+We showed him the prototype and she was really impressed and loved the idea.
+Through our meeting, she gave us some bullet point according to her needs and from what she saw from the prototype.
+To summarize, she gave us a green light to start developing the product according to the prototype and to some parts of the SRS document that we introduced to her.
