@@ -1,4 +1,20 @@
+## Iteration 4 - Manager Tools
 
+## Table of contents
+* [Iteration Goals](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter-4---Manager-tools#goals)
+* [Team Roles](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter-4---Manager-tools#team-roles)
+* [Task Management](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter-4---Manager-tools#task-management)
+* [Total Estimation](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter-4---Manager-tools#total-estimation)
+* [Screen Shots](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter-4---Manager-tools#screen-shots)
+* [Diagrams](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter-4---Manager-tools#diagrams)
+* [Code review](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter-4---Manager-tools#code-review)
+* [Code tests](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter-4---Manager-tools#code-tests)
+* [Meeting Summaries](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter-4---Manager-tools#meeting-summaries)
+* [Retrospective](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter-4---Manager-tools#retrospective)
+* [Client Feedback](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter-4---Manager-tools#client-feedback)
+* [Deployment](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter-4---Manager-tools#deployment)
+
+## Goals
 **In this iteration we are planning to build the management pages and implement the management tools**
 
 * [creating Manager home page](https://github.com/Itay-Hefetz/ScientistsCompetition/issues/12)
@@ -28,3 +44,33 @@
 ***
 
 **Remark: You can view our US(User stories) in our SRS document**
+
+## Team Roles
+In this iteration we have divided the work in the following order:
+**Adi Halali** - 
+**Moran Zargari**-
+**Itay Hefetz** -
+**Alex Levenzon**-
+**Igor Kholodenko**-
+
+## Task Management
+### Issues and boards
+The current tasks, and their matching iterations and priority can be found in the [issues page](https://github.com/Itay-Hefetz/ScientistsCompetition/issues)
+
+The main project Kanban board can be found [here](https://github.com/Itay-Hefetz/ScientistsCompetition/projects/4)
+
+
+### Total Estimation
+In this iteration our time estimations was considered by changes that was suggestated by the costumer about the deployment of the contant and useres info. those last minute changes was added to the project, and still our estimation of finishing was on time.
+
+### Screen Shots
+Before iteration:
+![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/after-iter3.JPG?raw=true)
+
+After Iteration:
+
+
+
+
+## Documentation
+### Diagrams
