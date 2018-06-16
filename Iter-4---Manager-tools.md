@@ -12,6 +12,7 @@
 * [Meeting Summaries](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter-4---Manager-tools#meeting-summaries)
 * [Retrospective](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter-4---Manager-tools#retrospective)
 * [Client Feedback](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter-4---Manager-tools#client-feedback)
+* [Deployment](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter-4---Manager-tools#Deployment)
 
 ## project summary
 
@@ -105,15 +106,20 @@ During our development meetings we discuss our tasks, divide them, plan the work
 ## Retrospective
 In this final iteration we had to finish all the Admin managing tools and doing testing for all the features in the pprojects. We did finish all of out tasks and it was very challenging to keep in the timeline we decided for it.
 
+## Client Feedback
+
+## Deployment
+
+
 # Project summary
 
-## Delivery
+### Delivery
 
 The product will be delivered in two forms:
 1. The actual product will be delivered as an Web site [Address](https://scientistscompetitionv1.firebaseapp.com/loginScreen).
 2. The code and comprehensive documentation will be delivered in this GitHub repository
 
-## Lessons and conclusions
+### Lessons and conclusions
 
 ### Project-wide retrospective
 In this project, we learned and implemnts some lessons to use in our next projects and in work
@@ -128,11 +134,11 @@ Overall, the project worked very well and communicatios both inside the team and
 
 The work process through the project was done in Agile. each iteration was 2 weeks and a meeting with the client was held at the end of each iteration. Commits were done to master branch to avoid big merges across the team and because of that some extreme programming principles were applied in the way of continuous integrations and frequent commits. This work process was perfect for the team n the way that it both set a boundary for features development time and gave us a feedback from the client every two weeks.
 
-## Testing
+### Testing
 
 In this 4th iteration we devoted the major time for testing and finding bugs in the code to improve the project.
 Testing was done both internally and externally as a Beta phase for the product.
 
-## Team values perspective
+### Team values perspective
 
 The values of full communication among the team members were applied throughout the entire development process. Though some discussions should have been made more openly and grudges among the team should have not been bottled to the point of frustration the overall team work was done in a good respective way.
