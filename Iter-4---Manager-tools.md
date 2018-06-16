@@ -12,7 +12,7 @@
 * [Meeting Summaries](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter-4---Manager-tools#meeting-summaries)
 * [Retrospective](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter-4---Manager-tools#retrospective)
 * [Client Feedback](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter-4---Manager-tools#client-feedback)
-* [Deployment](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter-4---Manager-tools#Deployment)
+* [Deployment](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter-4---Manager-tools#deployment)
 
 ## project summary
 
