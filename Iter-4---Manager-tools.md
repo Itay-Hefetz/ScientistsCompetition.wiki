@@ -76,7 +76,7 @@ Before iteration:
 
 After Iteration:
 
-![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/after4iteration.PNG?raw=true)
+![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/after-iter4.JPG?raw=true)
 
 
 ## Documentation
