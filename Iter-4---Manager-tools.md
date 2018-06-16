@@ -12,7 +12,6 @@
 * [Meeting Summaries](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter-4---Manager-tools#meeting-summaries)
 * [Retrospective](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter-4---Manager-tools#retrospective)
 * [Client Feedback](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter-4---Manager-tools#client-feedback)
-* [Deployment](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter-4---Manager-tools#deployment)
 
 ## project summary
 
@@ -78,7 +77,7 @@ Before iteration:
 
 After Iteration:
 
-
+![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/after4iteration.PNG?raw=true)
 
 
 ## Documentation
