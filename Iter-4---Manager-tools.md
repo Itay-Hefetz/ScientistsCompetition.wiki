@@ -14,6 +14,15 @@
 * [Client Feedback](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter-4---Manager-tools#client-feedback)
 * [Deployment](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter-4---Manager-tools#deployment)
 
+## project summary
+
+- [Delivery](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter-4---Manager-tool#delivery)
+- [Lessons and conclusions](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter-4---Manager-toollessons-and-conclusions)
+  - [Project-wide retrospective](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter-4---Manager-tool#project-wide-retrospective)
+  - [Work process](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter-4---Manager-tool#work-process)
+- [Testing](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter-4---Manager-tool#testing)
+- [Team values perspective](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter-4---Manager-tool#team-values-perspective)
+
 ## Goals
 **In this iteration we are planning to build the management pages and implement the management tools**
 
@@ -81,3 +90,51 @@ Code review is shared across team members both verbally and through group e-mail
 ### Code tests
 Manager Project List in the current Competition
 ![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/project-list.png?raw=true)
+
+Exporting all Info to Excel
+![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/%D7%99%D7%A6%D7%99%D7%A8%D7%AA%20%D7%98%D7%91%D7%9C%D7%AA%20%D7%90%D7%A7%D7%A1%D7%9C.PNG?raw=true)
+
+Publishing Result
+![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/%D7%A4%D7%A8%D7%A1%D7%95%D7%9D%20%D7%AA%D7%95%D7%A6%D7%90%D7%95%D7%AA.PNG?raw=true)
+
+Creating & Updating all Kind of Users
+![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/%D7%99%D7%A6%D7%99%D7%A8%D7%AA%20%D7%9E%D7%A9%D7%AA%D7%9E%D7%A9%D7%99%D7%9D.png?raw=true)
+
+### Meeting Summaries
+Almost all of our development process is held during our weekly 2-3 days meeting at our college. Working as a team is a great idea and has a lot of advantages. 
+During our development meetings we discuss our tasks, divide them, plan the work and of course - implementing the features of this iteration.
+
+## Retrospective
+In this final iteration we had to finish all the Admin managing tools and doing testing for all the features in the pprojects. We did finish all of out tasks and it was very challenging to keep in the timeline we decided for it.
+
+# Project summary
+
+## Delivery
+
+The product will be delivered in two forms:
+1. The actual product will be delivered as an Web site [Address](https://scientistscompetitionv1.firebaseapp.com/loginScreen).
+2. The code and comprehensive documentation will be delivered in this GitHub repository
+
+## Lessons and conclusions
+
+### Project-wide retrospective
+In this project, we learned and implemnts some lessons to use in our next projects and in work
+
+1. Solutions found in contradiction to the project director can be better than solutions provided by the director, and the team should always rely on their own intuitions as the actual developers.
+2. Limitation should always be presented to the organization at each meeting since as non-developers the client usually doesn't understand the difficulties present to the team 
+3. Documentation is important only to a point at which no one will need it. The project documents should always be concise and accurate to the nature of their purpose.
+
+Overall, the project worked very well and communicatios both inside the team and with the organization were good. The code was written professionally and the product was delivered with high standards. Improvements could have been made by including all the team members in even minor decisions for comprehensive feedback. Challenges were encountered in the form of external services integration such as Firebase, but all challenges were consequentially resolved. The [risk management table](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Inception#risk-management) was accurate from the start and due to the risks being thought for the difficulties made by them were easier to handle. Work with the client was very productive and each meeting led to major improvements in the product. At this point, no further support for the product has been discussed.
+
+### Work process
+
+The work process through the project was done in Agile. each iteration was 2 weeks and a meeting with the client was held at the end of each iteration. Commits were done to master branch to avoid big merges across the team and because of that some extreme programming principles were applied in the way of continuous integrations and frequent commits. This work process was perfect for the team n the way that it both set a boundary for features development time and gave us a feedback from the client every two weeks.
+
+## Testing
+
+In this 4th iteration we devoted the major time for testing and finding bugs in the code to improve the project.
+Testing was done both internally and externally as a Beta phase for the product.
+
+## Team values perspective
+
+The values of full communication among the team members were applied throughout the entire development process. Though some discussions should have been made more openly and grudges among the team should have not been bottled to the point of frustration the overall team work was done in a good respective way.
