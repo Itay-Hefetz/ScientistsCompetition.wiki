@@ -113,15 +113,14 @@ In this final iteration we had to finish all the Admin managing tools and doing 
 ### Lessons from the lecture or practice
 
 ### Web-app screen shots with the available and functional web-pages
+Useres list and manager toolbar
 ![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/iter4a.jpg?raw=true)
-
+Send messages to different groups of users, including individual messages
 ![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/iter4b.jpg?raw=true)
-
-![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/iter4c.jpg?raw=true)
-
-![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/iter4d.jpg?raw=true)
-
-![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/iter4e.jpg?raw=true)
+The list of projects in the competition, including advanced management options
+![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/iter4c.JPG?raw=true)
+Viewing messages, including the option to reply to a message and delete messages
+![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/iter4e.JPG?raw=true)
 
 
 ## Client Feedback
