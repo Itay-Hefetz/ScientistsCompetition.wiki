@@ -106,6 +106,15 @@ During our development meetings we discuss our tasks, divide them, plan the work
 ## Retrospective
 In this final iteration we had to finish all the Admin managing tools and doing testing for all the features in the pprojects. We did finish all of out tasks and it was very challenging to keep in the timeline we decided for it.
 
+### Strengths in this iteration
+
+### Inertia weaknesses
+
+### Lessons from the lecture or practice
+
+### Web-app screen shots with the available and functional web-pages
+
+
 ## Client Feedback
 
 ## Deployment
