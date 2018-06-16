@@ -49,9 +49,8 @@
 * [Security](https://github.com/Itay-Hefetz/ScientistsCompetition/issues/29)
   * Protect pages, so only allowed users can observe pages.
 
-***
-
 **Remark: You can view our US(User stories) in our SRS document**
+
 
 ## Team Roles
 In this iteration we have divided the work in the following order:
