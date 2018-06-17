@@ -55,11 +55,19 @@
 
 ## Team Roles
 In this iteration we have divided the work in the following order:
-**Adi Halali** - 
-**Moran Zargari**-
-**Itay Hefetz** -
-**Alex Levenzon**-
-**Igor Kholodenko**-
+
+**Adi Halali** - Responsible for all application pages design and nav-bar operation handings, especially at managers page 
+
+**Moran Zargari**- Responsible for the development of all the tables in the web-app the display information and allowing 
+                   different operations to managers, checkers and teachers
+
+**Itay Hefetz** - Responsible for messages system development, adapting web-forms for different users and making 
+                  validation requirements 
+
+**Alex Levenzon**- Responsible for messages system development. competition settings developments, excel export 
+                   development, some more service tools and form fixes.
+ 
+**Igor Kholodenko**- Responsible for QA
 
 ## Task Management
 ### Issues and boards
