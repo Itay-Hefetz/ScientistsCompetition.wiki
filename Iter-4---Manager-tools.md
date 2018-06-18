@@ -154,7 +154,7 @@ The product will be delivered in two forms:
 1. The actual product will be delivered as an Web site that can be found at this [Address](https://scientistscompetitionv1.firebaseapp.com/loginScreen).
 2. The code and comprehensive documentation will be delivered through our GitHub repository
 
-### Lessons and conclusions
+## Lessons and conclusions
 
 ### Project-wide retrospective
 In this project, we learned and implemnts some lessons to use in our next projects and in work
