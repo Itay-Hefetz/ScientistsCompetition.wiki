@@ -120,8 +120,11 @@ In this final iteration, the development process was quiet challenging and took 
 Working as a team, most of the time together, proved itself really well in all aspects and saved us a lot of time not deal with issues that related to under knowledge. If somebody got stuck - one of our team members gave him an extra hand. Also, coping with bugs and fixing then as a team was really useful to our development experience and to the progress of the project. In this iteration we understood what does it mean to cope with clients last minute wishes and negative/positive feedback. On the bottom line, we answered well to all client requests, both verbally or in a way of developing the feature that he asked.
 
 ### Inertia weaknesses
+Because of the pressure from the end of the semester, it was really hard for us to concentrate on the project and to stay cool with the final minute client requests. 
 
 ### Lessons from the lecture or practice
+Actually in this iteration we took some parts of knowledge that we gained through all of the semester lectures. 
+Each lesson gave us a point of thinking or an idea for how to finish the project on the best side
 
 ### Web-app screen shots with the available and functional web-pages
 Useres list and manager toolbar
@@ -135,9 +138,13 @@ Viewing messages, including the option to reply to a message and delete messages
 
 
 ## Client Feedback
+During this iteration we held a meeting and phone discussions with the customer. We presented him our current deployment of the website and asked some final questions about the features that we developed and will be developed, that were not so clear to us. The customer was really impressed from what we did so far. The customer gave us some comments about things that he wanted to change and also told us how the last development features should be and what they should include.
+As for our thoughts, the client is really impressed with the web-site and will definitely use it! 
+
 
 ## Deployment
-
+Final version of our web-app can be found [here]
+All client requirements are done.
 
 # Project summary
 
