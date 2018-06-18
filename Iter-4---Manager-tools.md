@@ -62,12 +62,12 @@ In this iteration we have divided the work in the following order:
                    different operations to managers, checkers and teachers
 
 **Itay Hefetz** - Responsible for messages system development, adapting web-forms for different users and making 
-                  validation requirements 
+                  validation requirements. Also wrote the Wiki
 
 **Alex Levenzon**- Responsible for messages system development. competition settings developments, excel export 
-                   development, some more service tools and form fixes.
+                   development, some more service tools and form fixes. Also wrote the Wiki
  
-**Igor Kholodenko**- Responsible for QA
+**Igor Kholodenko**- Responsible for QA. Also wrote the Wiki
 
 ## Task Management
 ### Issues and boards
@@ -77,7 +77,8 @@ The main project Kanban board can be found [here](https://github.com/Itay-Hefetz
 
 
 ### Total Estimation
-In this iteration our time estimations was considered by changes that was suggestated by the costumer about the deployment of the contant and useres info. those last minute changes was added to the project, and still our estimation of finishing was on time.
+In this iteration our time estimations were correct and we managed to finish all of our development tasks on time. This is mainly because of that we started the work on managers page at the third iteration. 
+On the last few days we got some feedback from the client with some requirements to change some features that were developed. Although the requirements were received in the last minute, we managed to complete them to.
 
 ### Screen Shots
 Before iteration:
@@ -92,7 +93,7 @@ After Iteration:
 ### Diagrams
 Relevant diagrams to all development iterations can be found at the [SDS document](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/SDS#uml-modeling)
 ### Code review
-Code review is shared across team members both verbally and through group e-mail. Also, all of our team members are responsible to document their written code after each commit that they made. Product files are divided into corresponding folders , each folder contains different feature or product service - with its corresponding files.
+Code review is shared across team members both verbally and through group e-mail. Also, all of our team members are responsible to document their written code after each commit that they made. Product files are divided into corresponding folders, each folder contains different feature or product service - with its corresponding files.
 
 ### Code tests
 Manager Project List in the current Competition
@@ -110,11 +111,13 @@ Creating & Updating all Kind of Users
 ### Meeting Summaries
 Almost all of our development process is held during our weekly 2-3 days meeting at our college. Working as a team is a great idea and has a lot of advantages. 
 During our development meetings we discuss our tasks, divide them, plan the work and of course - implementing the features of this iteration.
+Especially in the last iteration we met more then before and also worked together on the phone
 
 ## Retrospective
-In this final iteration we had to finish all the Admin managing tools and doing testing for all the features in the pprojects. We did finish all of out tasks and it was very challenging to keep in the timeline we decided for it.
+In this final iteration, the development process was quiet challenging and took from us much more time and effort then any other iterations. We managed to finish all of our tasks on time, before the final presentation that will be held on this week. We managed to complete all of our development issues that were opened, and made them, for our thoughts, on the best side.
 
 ### Strengths in this iteration
+Working as a team, most of the time together, proved itself really well in all aspects and saved us a lot of time not deal with issues that related to under knowledge. If somebody got stuck - one of our team members gave him an extra hand. Also, coping with bugs and fixing then as a team was really useful to our development experience and to the progress of the project. In this iteration we understood what does it mean to cope with clients last minute wishes and negative/positive feedback. On the bottom line, we answered well to all client requests, both verbally or in a way of developing the feature that he asked.
 
 ### Inertia weaknesses
 
