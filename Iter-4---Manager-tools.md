@@ -167,12 +167,11 @@ Overall, the project worked very well and communicatios both inside the team and
 
 ### Work process
 
-The work process through the project was done in Agile. each iteration was 2 weeks and a meeting with the client was held at the end of each iteration. Commits were done to master branch to avoid big merges across the team and because of that some extreme programming principles were applied in the way of continuous integrations and frequent commits. This work process was perfect for the team n the way that it both set a boundary for features development time and gave us a feedback from the client every two weeks.
+Work process through the project was done in Agile. each iteration held 2 weeks and a meeting with the client was held at the end of almost each iteration. Commits were done to master branch to avoid big merges across the team and because of that some extreme programming principles were applied in the way of continuous integrations and frequent commits. This work process was perfect for the team in the way that it both set a boundary for features development time and gave us a feedback from the client every two weeks.
 
 ### Testing
-
-In this 4th iteration we devoted the major time for testing and finding bugs in the code to improve the project.
-Testing was done both internally and externally as a Beta phase for the product.
+Through all of our development process(During all 4 iterations), testings were inseparable part of the development process. Each team member was responsible during each iteration to test his development functions/pages and was responsible to check the whole system functions. If one found a bug - he immediately updated other team members and wrote it down in a "bug list" that we managed in Google Docs. This method was really useful for us and it was really comfortable during the development process.
+At the end of the last iteration we set down for a day of QA and last bug fixes in order to give as much as complete and working product to the client.  
 
 ### Team values perspective
 
