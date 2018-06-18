@@ -151,8 +151,8 @@ All client requirements are done.
 ### Delivery
 
 The product will be delivered in two forms:
-1. The actual product will be delivered as an Web site [Address](https://scientistscompetitionv1.firebaseapp.com/loginScreen).
-2. The code and comprehensive documentation will be delivered in this GitHub repository
+1. The actual product will be delivered as an Web site that can be found at this [Address](https://scientistscompetitionv1.firebaseapp.com/loginScreen).
+2. The code and comprehensive documentation will be delivered through our GitHub repository
 
 ### Lessons and conclusions
 
