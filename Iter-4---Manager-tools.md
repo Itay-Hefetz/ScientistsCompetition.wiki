@@ -174,5 +174,11 @@ Through all of our development process(During all 4 iterations), testings were i
 At the end of the last iteration we set down for a day of QA and last bug fixes in order to give as much as complete and working product to the client.  
 
 ### Team values perspective
+During all of the development process we tried to maintain strong team connections and communications. 
+Those were reflected by
 
-The values of full communication among the team members were applied throughout the entire development process. Though some discussions should have been made more openly and grudges among the team should have not been bottled to the point of frustration the overall team work was done in a good respective way.
+* Working together as a team in the college's conference room once or twice a week
+* Daily team updates proved them selves very helpful do the development process
+* Analyzing each iteration process as a team and taking the good points and learning from the bad - for the next iteration
+
+Also during the iterations development - if we had some disagreements on some topic - we managed to close all the gaps between us in a polite and quick way.
