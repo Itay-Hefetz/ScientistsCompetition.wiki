@@ -157,11 +157,16 @@ The product will be delivered in two forms:
 ## Lessons and conclusions
 
 ### Project-wide retrospective
-In this project, we learned and implemnts some lessons to use in our next projects and in work
+During the development process that was done through the semester, we got to conclusion in some points:
 
-1. Solutions found in contradiction to the project director can be better than solutions provided by the director, and the team should always rely on their own intuitions as the actual developers.
-2. Limitation should always be presented to the organization at each meeting since as non-developers the client usually doesn't understand the difficulties present to the team 
-3. Documentation is important only to a point at which no one will need it. The project documents should always be concise and accurate to the nature of their purpose.
+1. Problem solving and finding solutions to problems that were popped during the development process is better to solve 
+   inside the development team - and not to relay on solutions that are given by the course team. Its better for us as 
+   junior engineers to solve problems by ourselves 
+2. Feature development limitations should always be presented to the client at the beginning of each iterations. Sometimes 
+   for the client some development feature sounds like a work of two seconds - but for the developers it could take much 
+   longer time.
+3. Documentation is important only to a point at which no one will need it. The project documents should always be concise 
+   and accurate to the nature of their purpose.
 
 Overall, the project worked very well and communicatios both inside the team and with the organization were good. The code was written professionally and the product was delivered with high standards. Improvements could have been made by including all the team members in even minor decisions for comprehensive feedback. Challenges were encountered in the form of external services integration such as Firebase, but all challenges were consequentially resolved. The [risk management table](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Inception#risk-management) was accurate from the start and due to the risks being thought for the difficulties made by them were easier to handle. Work with the client was very productive and each meeting led to major improvements in the product. At this point, no further support for the product has been discussed.
 
