@@ -137,7 +137,8 @@ Viewing messages, including the option to reply to a message and delete messages
 ![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/iter4e.JPG?raw=true)
 Open/ close competition. 
 ![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/iter4f.JPG?raw=true)
-
+Projects table
+![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/iter4g.JPG?raw=true)
 
 ## Client Feedback
 During this iteration we held a meeting and phone discussions with the customer. We presented him our current deployment of the website and asked some final questions about the features that we developed and will be developed, that were not so clear to us. The customer was really impressed from what we did so far. The customer gave us some comments about things that he wanted to change and also told us how the last development features should be and what they should include.
