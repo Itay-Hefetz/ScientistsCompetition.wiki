@@ -196,12 +196,12 @@ Those were reflected by
 Also during the iterations development - if we had some disagreements on some topic - we managed to close all the gaps between us in a polite and quick way.
 
 ### Project-wide retrospective
-* implementaion - After the first meeting, we were sure that we should use Angular, because the practitioner of the course 
-  taught us this language as the programming language of the course, but after about three weeks of developing the code we 
-  realized that Angular did not meet our requirements , And that we must switch to another language - IONIC. In this 
-  language, the creation of a website and an app that is supported on different platforms is much more convenient and 
-  efficient. In his case, this lesson is very important because it has been stolen from us for a long time, which was 
-  significant during the overall development.
+* implementaion - From the beginning of the semester we knew that this project won't be just a regular development task.
+                  We knew that we are going to learn the development language(Angular 2) and the environment (VS code, 
+                  Firebase) completely through the development process. It was not a simple challenge at all but we think 
+                  that we coped with it very well. This course gave us a real opportunity to feel from close how industry 
+                  looks like - when you have to compete with new challenges on pressure everyday and for that we are 
+                  thankful to the course team. 
 * Requirements - During our first meeting with the client, it was made clear to us what she expected the app to have. We 
   did meet our requirements, but at the second meeting we showed her the product, she decided that the structure she chose 
   was less "friendly" to the user, and that we had to change it (although it was made clear to her at the meeting that it 
