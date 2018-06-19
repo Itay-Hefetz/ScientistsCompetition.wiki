@@ -135,6 +135,8 @@ The list of projects in the competition, including advanced management options
 ![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/iter4c.JPG?raw=true)
 Viewing messages, including the option to reply to a message and delete messages
 ![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/iter4e.JPG?raw=true)
+Open/ close competition. 
+![](https://github.com/Itay-Hefetz/ScientistsCompetition/blob/master/Documents/iter4f.JPG?raw=true)
 
 
 ## Client Feedback
