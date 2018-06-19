@@ -208,3 +208,5 @@ Also during the iterations development - if we had some disagreements on some to
                  changed, and those changes were not so simple to implement. The most important lesson from this part was 
                  to create some boundaries that we will not pass and from the other side - to be more in contact with the 
                  client in order to catch changes as fast as it possible.
+
+* Testings - We can say that this point, from our view, has to be discussed at the early beginning of the semester and has to include explanations on how to write automation tests for our project. We feel that if we were using this knowledge from the beginning of the development - and were writing automation tests - the development process could be much easier for us.  
