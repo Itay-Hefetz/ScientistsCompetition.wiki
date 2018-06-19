@@ -134,4 +134,4 @@ Pages that are still under development:
 * Managers home page
 
 ## Next Iteration Planning
-The fourth iteration planning can be found [here](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter-4---Manager-tools)
+The fourth iteration planning can be found [here](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Iter-4---Manager-tools-,-QA-&-Debugging)
