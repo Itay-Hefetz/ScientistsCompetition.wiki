@@ -170,7 +170,12 @@ During the development process that was done through the semester, we got to con
 
 Overall, the project development went very well for us and communications both inside the team and with the client were good. The code was written with high standards and the product was delivered on time with all and even extra features. 
 As for some improvements - it would be nice if the course team will be more involved in clients requests - not all requests are severe for this kind of project and course.
-Challenges were encountered in the form of coping with completely new to us development language(Angular 2) and external services integration, such as Firebase, but all challenges were consequentially resolved. The [risk management table](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Inception#risk-management) was accurate from the beginning and due to the risks being thought for the difficulties made by them it was easier to handle with. Work with the client was very productive and each meeting led to major improvements in the product. 
+Challenges were encountered in the form of coping with completely new to us development language(Angular 2) and external services integration, such as Firebase. but all challenges were consequentially resolved. The [risk management table](https://github.com/Itay-Hefetz/ScientistsCompetition/wiki/Inception#risk-management) was accurate from the beginning and due to the risks being thought for the difficulties made by them it was easier to handle with. Work with the client was very productive and each meeting led to major improvements in the product. 
+
+### Security 
+Security in our web-app was reflected by securing our web-app with authentication system - only registered and authenticated users can login into the system. Also, security took part by creating different web pages for different user types. Admin's home page is only for admin, also at teachers and checkers. For example, only admin can access his home page and student can't access web-pages that are connected to checker/teacher/manager. 
+From the side of data encryption - data that is stored in our system is encrypted by Firebase database and passwords are stored only in the Google authentication module. 
+Our client made it clear that personal users information isn't considered sensitive in this web-app.
 
 ### Work process
 
