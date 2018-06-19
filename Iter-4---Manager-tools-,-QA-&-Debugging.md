@@ -73,7 +73,7 @@ In this iteration we have divided the work in the following order:
 ### Issues and boards
 The current tasks, and their matching iterations and priority can be found in the [issues page](https://github.com/Itay-Hefetz/ScientistsCompetition/issues)
 
-The main project Kanban board can be found [here](https://github.com/Itay-Hefetz/ScientistsCompetition/projects/4)
+The main project Kanban board can be found [here](https://scientistscompetition.firebaseapp.com)
 
 
 ### Total Estimation
@@ -146,8 +146,7 @@ As for our thoughts, the client is really impressed with the web-site and will d
 
 
 ## Deployment
-Final version of our web-app can be found [here]
-(https://scientistscompetition.firebaseapp.com)
+Final version of our web-app can be found [here](https://scientistscompetition.firebaseapp.com)
 All client requirements are done.
 
 # Project summary
