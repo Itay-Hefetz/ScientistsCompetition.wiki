@@ -194,3 +194,16 @@ Those were reflected by
 * Analyzing each iteration process as a team and taking the good points and learning from the bad - for the next iteration
 
 Also during the iterations development - if we had some disagreements on some topic - we managed to close all the gaps between us in a polite and quick way.
+
+### Project-wide retrospective
+* implementaion - After the first meeting, we were sure that we should use Angular, because the practitioner of the course 
+  taught us this language as the programming language of the course, but after about three weeks of developing the code we 
+  realized that Angular did not meet our requirements , And that we must switch to another language - IONIC. In this 
+  language, the creation of a website and an app that is supported on different platforms is much more convenient and 
+  efficient. In his case, this lesson is very important because it has been stolen from us for a long time, which was 
+  significant during the overall development.
+* Requirements - During our first meeting with the client, it was made clear to us what she expected the app to have. We 
+  did meet our requirements, but at the second meeting we showed her the product, she decided that the structure she chose 
+  was less "friendly" to the user, and that we had to change it (although it was made clear to her at the meeting that it 
+  might happen but she still insisted). So we had to change the structure of the appellation again, which took a long time 
+  and energy from us.
