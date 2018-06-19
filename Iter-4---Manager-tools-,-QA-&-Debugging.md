@@ -202,8 +202,9 @@ Also during the iterations development - if we had some disagreements on some to
                   that we coped with it very well. This course gave us a real opportunity to feel from close how industry 
                   looks like - when you have to compete with new challenges on pressure everyday and for that we are 
                   thankful to the course team. 
-* Requirements - During our first meeting with the client, it was made clear to us what she expected the app to have. We 
-  did meet our requirements, but at the second meeting we showed her the product, she decided that the structure she chose 
-  was less "friendly" to the user, and that we had to change it (although it was made clear to her at the meeting that it 
-  might happen but she still insisted). So we had to change the structure of the appellation again, which took a long time 
-  and energy from us.
+
+* Requirements - Dealing with clients requirements thought us some important things too. Requirements were written down 
+                 already in the SRS page after meeting with the client but through all of the development process they 
+                 changed, and those changes were not so simple to implement. The most important lesson from this part was 
+                 to create some boundaries that we will not pass and from the other side - to be more in contact with the 
+                 client in order to catch changes as fast as it possible.
